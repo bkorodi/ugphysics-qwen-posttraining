@@ -1,0 +1,43 @@
+{
+  "epochs": 1,
+  "seed": 42,
+  "samples_per_question": 4,
+  "questions_per_update": 4,
+  "training_thinking_tokens": 4096,
+  "training_answer_tokens": 2048,
+  "temperature": 1.0,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "learning_rate": 1e-05,
+  "warmup_updates": 5,
+  "kl_beta": 0.02,
+  "advantage_epsilon": 0.0001,
+  "max_grad_norm": 1.0,
+  "weight_decay": 0.0,
+  "logprob_chunk_tokens": 256,
+  "checkpoint_every_updates": 10,
+  "sampling_logprob_tolerance": 0.3,
+  "training_transformers": "5.5.4",
+  "training_torch": "2.13.0+cu130",
+  "evaluation_vllm": "0.32.0",
+  "rollout_backend": "vllm",
+  "vllm_gpu_memory_utilization": 0.5,
+  "vllm_max_batched_tokens": 8192,
+  "vllm_importance_ratio_cap": 2.0,
+  "vllm_smoke_mean_logprob_delta": 0.3,
+  "fast_kernels": {
+    "flash_linear_attention": "0.6.0",
+    "causal_conv1d": "1.7.0",
+    "triton": "3.7.1",
+    "benchmark_tokens": 2048,
+    "max_mean_logprob_delta": 0.15,
+    "min_gradient_cosine": 0.95,
+    "use_causal_conv1d": false
+  },
+  "continuation": {
+    "run": "grpo-physics-vllm-fla-only",
+    "checkpoint": "checkpoint-0125",
+    "parent_manifest_sha256": "fe3ff3b0c045ec5ac404a8b9243662c6ad3f5857123b49a1b867d6930b1636aa",
+    "epoch_offset": 1
+  }
+}

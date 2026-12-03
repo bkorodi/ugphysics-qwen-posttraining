@@ -1,0 +1,5 @@
+accelerate==1.13.0
+bitsandbytes==0.50.2
+huggingface-hub==1.33.0
+peft==0.19.1
+transformers==5.5.4

@@ -1,0 +1,56 @@
+{
+  "matched_thinking_on": {
+    "base": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "dtype": "bf16",
+    "frozen_prompts_sha256": "2e1105b06e13d6cf0655aa8cb6097e16ea3493c5154b51f9ca40056353a43989",
+    "vllm": "0.32.0",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "presence_history": "generated tokens for this question",
+      "seed_rule": "seed plus benchmark index"
+    },
+    "phase_budgets": {
+      "thinking_tokens": 8192,
+      "answer_tokens": 4096,
+      "close_token": 248069
+    },
+    "stop": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ],
+    "concurrencies": [
+      16
+    ],
+    "sweep_model": "adapter",
+    "max_model_len": 13312,
+    "prefix_caching": false,
+    "engine_sequences": 32
+  },
+  "released_thinking_off": {
+    "backend": "llama.cpp b12065",
+    "precision": "Q8_0",
+    "sampling": "greedy",
+    "output_cap": 4096,
+    "note": "Historical configuration with a different prompt and engine."
+  },
+  "matching_question_count": 500,
+  "rule_judge": "strict extraction, official rule judge at precision 0.01, both arms",
+  "model_identity": {
+    "checkpoint": "checkpoint-0125",
+    "adapter_sha256": "0e398cf8966b8660547642a9a6a56222163f5feffb8929d59fa10fbed468e9ae",
+    "half_strength_base_sha256": "0c37f92950428e95f2d95f3cd4055ebf09fbc085c9fa4d48addb7f4cc1016d4a"
+  },
+  "grpo_adapter_strength": 1.0,
+  "base_bf16_model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "claude_verdict_freeze_sha256": "c3b96101030d0a6403cb95888d71591880cfa2e149af939fbd285c8519ff44a3"
+}

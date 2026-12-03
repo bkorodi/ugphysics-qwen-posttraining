@@ -1,0 +1,16 @@
+{
+  "base_repo": "Qwen/Qwen3.5-2B",
+  "teacher_pairs": 5001,
+  "source_manifest_sha256": "439313f092ef78cd4c14a93eb30f1afbde8951f4db039d202f14ed24959a4c24",
+  "source_corpus_sha256": "8d887892283456102c02d43b09eb1452272382c8a3a7e9b6c74d868de51a83e2",
+  "max_length": 8192,
+  "verified_matches": {
+    "exact_after_trim": 4994,
+    "documented_false_missing_heading_removed": 7
+  },
+  "retained_before_split": 4841,
+  "counts": {
+    "train": 4765,
+    "validation": 76
+  }
+}

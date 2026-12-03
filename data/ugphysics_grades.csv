@@ -1,0 +1,2001 @@
+question_id,subject,model,strict_correct,earlier_correct,blind_verdict,blind_review_path,thinking_tokens,answer_tokens,thinking_end,stop_type,multiple_closures
+31,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,1809,forced,eos,1
+31,Classical Electromagnetism,off,0,0,incorrect,pass1,,1053,,eos,0
+31,Classical Electromagnetism,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+31,Classical Electromagnetism,sft,1,1,correct,pass1,8192,599,forced,eos,0
+34,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,678,forced,eos,0
+34,Classical Electromagnetism,off,0,1,correct,pass1,,3572,,eos,0
+34,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+34,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,511,forced,eos,0
+36,Classical Electromagnetism,grpo,0,1,correct,pass1,4526,329,natural,eos,0
+36,Classical Electromagnetism,off,0,0,incorrect,fullread,,986,,eos,0
+36,Classical Electromagnetism,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+36,Classical Electromagnetism,sft,0,1,correct,pass1,7156,416,natural,eos,0
+61,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+61,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+61,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+61,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,1239,forced,eos,0
+70,Electrodynamics,grpo,0,1,correct,fullread,3359,112,natural,eos,0
+70,Electrodynamics,off,0,1,correct,fullread,,434,,eos,0
+70,Electrodynamics,on,0,1,correct,fullread,8192,484,forced,eos,0
+70,Electrodynamics,sft,0,1,correct,pass2,752,179,natural,eos,0
+94,Classical Electromagnetism,grpo,0,1,correct,pass1,8192,612,forced,eos,0
+94,Classical Electromagnetism,off,0,0,incorrect,fullread,,4096,,limit,0
+94,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,1
+94,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+113,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+113,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+113,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+113,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+134,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,523,forced,eos,0
+134,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+134,Classical Electromagnetism,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+134,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+153,Classical Electromagnetism,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+153,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+153,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+153,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+154,Electrodynamics,grpo,0,0,incorrect,pass1,8192,840,forced,eos,0
+154,Electrodynamics,off,0,0,incorrect,fullread,,1880,,eos,0
+154,Electrodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+154,Electrodynamics,sft,0,1,correct,pass1,8192,1238,forced,eos,0
+160,Classical Electromagnetism,grpo,1,1,correct,pass1,5650,234,natural,eos,0
+160,Classical Electromagnetism,off,0,1,correct,pass1,,1564,,eos,0
+160,Classical Electromagnetism,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+160,Classical Electromagnetism,sft,1,1,correct,pass1,7790,237,natural,eos,0
+176,Classical Electromagnetism,grpo,0,1,correct,pass1,2176,290,natural,eos,0
+176,Classical Electromagnetism,off,0,,correct,pass1,,738,,eos,0
+176,Classical Electromagnetism,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+176,Classical Electromagnetism,sft,0,1,correct,pass1,3973,382,natural,eos,0
+178,Electrodynamics,grpo,0,0,incorrect,fullread,8192,244,forced,eos,0
+178,Electrodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+178,Electrodynamics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+178,Electrodynamics,sft,0,1,correct,pass1,8192,682,forced,eos,0
+185,Classical Electromagnetism,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+185,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+185,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+185,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+188,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,866,forced,eos,0
+188,Classical Electromagnetism,off,0,0,correct,pass1,,1306,,eos,0
+188,Classical Electromagnetism,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+188,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+204,Electrodynamics,grpo,0,0,incorrect,pass1,8192,488,forced,eos,0
+204,Electrodynamics,off,0,0,incorrect,pass1,,810,,eos,0
+204,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+204,Electrodynamics,sft,1,1,incorrect,fullread,8192,714,forced,eos,0
+235,Classical Electromagnetism,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+235,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+235,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+235,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+245,Classical Electromagnetism,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+245,Classical Electromagnetism,off,0,0,incorrect,pass1,,1631,,eos,0
+245,Classical Electromagnetism,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+245,Classical Electromagnetism,sft,0,0,correct,fullread,6837,367,natural,eos,0
+253,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,596,forced,eos,0
+253,Classical Electromagnetism,off,0,0,incorrect,pass1,,1328,,eos,0
+253,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+253,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+258,Electrodynamics,grpo,0,0,incorrect,pass1,8192,412,forced,eos,0
+258,Electrodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+258,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+258,Electrodynamics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+261,Classical Electromagnetism,grpo,0,1,correct,fullread,4816,465,natural,eos,0
+261,Classical Electromagnetism,off,0,,correct,pass1,,848,,eos,0
+261,Classical Electromagnetism,on,0,1,correct,pass2,8192,828,forced,eos,0
+261,Classical Electromagnetism,sft,0,1,correct,fullread,5419,607,natural,eos,0
+268,Classical Electromagnetism,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+268,Classical Electromagnetism,off,0,0,incorrect,pass1,,4096,,limit,0
+268,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+268,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+281,Electrodynamics,grpo,0,1,correct,pass2,8192,351,forced,eos,0
+281,Electrodynamics,off,0,0,incorrect,pass1,,1072,,eos,0
+281,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+281,Electrodynamics,sft,0,0,correct,pass2,8192,396,forced,eos,0
+283,Classical Electromagnetism,grpo,0,1,correct,pass1,8192,1142,forced,eos,0
+283,Classical Electromagnetism,off,0,0,incorrect,pass1,,1005,,eos,0
+283,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+283,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+314,Classical Electromagnetism,grpo,1,1,correct,pass1,8074,198,natural,eos,0
+314,Classical Electromagnetism,off,0,1,correct,pass1,,600,,eos,0
+314,Classical Electromagnetism,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+314,Classical Electromagnetism,sft,1,1,correct,pass1,3502,207,natural,eos,0
+335,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,329,forced,eos,0
+335,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+335,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+335,Classical Electromagnetism,sft,1,1,correct,pass1,8192,121,forced,eos,0
+345,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,573,forced,eos,0
+345,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+345,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+345,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+365,Classical Electromagnetism,grpo,0,0,unscorable,fullread,8192,532,forced,eos,0
+365,Classical Electromagnetism,off,0,0,incorrect,fullread,,4096,,limit,0
+365,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+365,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,685,forced,eos,0
+387,Electrodynamics,grpo,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+387,Electrodynamics,off,0,0,incorrect,pass1,,4096,,limit,0
+387,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+387,Electrodynamics,sft,0,0,incorrect,pass1,8192,653,forced,eos,0
+399,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,449,forced,eos,0
+399,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+399,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+399,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,907,forced,eos,0
+402,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,1015,forced,eos,0
+402,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+402,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+402,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,1147,forced,eos,0
+403,Electrodynamics,grpo,0,1,correct,fullread,8192,509,forced,eos,0
+403,Electrodynamics,off,0,0,incorrect,pass2,,755,,eos,0
+403,Electrodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+403,Electrodynamics,sft,1,1,correct,fullread,8192,617,forced,eos,0
+418,Classical Electromagnetism,grpo,0,1,correct,pass2,4702,327,natural,eos,0
+418,Classical Electromagnetism,off,0,,correct,fullread,,643,,eos,0
+418,Classical Electromagnetism,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+418,Classical Electromagnetism,sft,0,1,correct,pass2,1208,246,natural,eos,0
+426,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,1159,forced,eos,0
+426,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+426,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+426,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+431,Electrodynamics,grpo,0,0,incorrect,pass1,8192,665,forced,eos,0
+431,Electrodynamics,off,0,0,incorrect,pass1,,4096,,limit,0
+431,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+431,Electrodynamics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+439,Classical Electromagnetism,grpo,0,1,unscorable,pass2,8192,225,forced,eos,0
+439,Classical Electromagnetism,off,0,0,unscorable,pass2,,902,,eos,0
+439,Classical Electromagnetism,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+439,Classical Electromagnetism,sft,0,0,unscorable,pass2,3744,313,natural,eos,0
+449,Electrodynamics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+449,Electrodynamics,off,0,0,incorrect,fullread,,4096,,limit,0
+449,Electrodynamics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+449,Electrodynamics,sft,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+458,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,956,forced,eos,1
+458,Classical Electromagnetism,off,0,0,incorrect,pass2,,4096,,limit,0
+458,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+458,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,293,forced,eos,0
+462,Classical Electromagnetism,grpo,1,1,correct,pass1,8192,276,forced,eos,0
+462,Classical Electromagnetism,off,1,1,incorrect,fullread,,1004,,eos,0
+462,Classical Electromagnetism,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+462,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,465,forced,eos,0
+474,Classical Electromagnetism,grpo,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+474,Classical Electromagnetism,off,0,0,incorrect,pass1,,863,,eos,0
+474,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+474,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+485,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,390,forced,eos,0
+485,Classical Electromagnetism,off,0,0,incorrect,pass1,,1119,,eos,0
+485,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+485,Classical Electromagnetism,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+498,Electrodynamics,grpo,0,0,incorrect,pass1,8192,320,forced,eos,0
+498,Electrodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+498,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+498,Electrodynamics,sft,0,0,incorrect,fullread,8192,372,forced,eos,0
+501,Electrodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+501,Electrodynamics,off,0,0,incorrect,pass1,,1066,,eos,0
+501,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+501,Electrodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+507,Electrodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+507,Electrodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+507,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+507,Electrodynamics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+508,Electrodynamics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+508,Electrodynamics,off,0,0,incorrect,fullread,,835,,eos,0
+508,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+508,Electrodynamics,sft,0,0,incorrect,pass1,8192,1099,forced,eos,0
+510,Electrodynamics,grpo,0,0,incorrect,pass2,8192,744,forced,eos,0
+510,Electrodynamics,off,0,,incorrect,pass2,,3718,,eos,0
+510,Electrodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+510,Electrodynamics,sft,0,0,incorrect,pass2,8192,636,forced,eos,0
+519,Classical Electromagnetism,grpo,1,1,correct,pass1,8192,272,forced,eos,1
+519,Classical Electromagnetism,off,0,0,incorrect,pass1,,1112,,eos,0
+519,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+519,Classical Electromagnetism,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+524,Electrodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+524,Electrodynamics,off,0,0,incorrect,fullread,,4096,,limit,0
+524,Electrodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+524,Electrodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+526,Classical Electromagnetism,grpo,0,0,incorrect,pass2,8192,705,forced,eos,0
+526,Classical Electromagnetism,off,0,,incorrect,pass2,,1983,,word,0
+526,Classical Electromagnetism,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+526,Classical Electromagnetism,sft,0,0,unscorable,pass2,8192,479,forced,eos,0
+542,Electrodynamics,grpo,0,0,incorrect,pass1,8192,3272,forced,eos,1
+542,Electrodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+542,Electrodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+542,Electrodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+558,Classical Electromagnetism,grpo,0,0,incorrect,pass1,8192,1514,forced,eos,0
+558,Classical Electromagnetism,off,0,0,incorrect,fullread,,2177,,eos,0
+558,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+558,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+565,Classical Electromagnetism,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+565,Classical Electromagnetism,off,0,0,incorrect,fullread,,4096,,limit,0
+565,Classical Electromagnetism,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+565,Classical Electromagnetism,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+576,Atomic Physics,grpo,1,1,correct,pass1,8192,2338,forced,eos,1
+576,Atomic Physics,off,0,1,correct,pass2,,4096,,limit,0
+576,Atomic Physics,on,1,1,correct,pass1,8192,680,forced,eos,0
+576,Atomic Physics,sft,1,1,correct,pass1,8192,372,forced,eos,0
+579,Atomic Physics,grpo,1,1,correct,fullread,7719,279,natural,eos,0
+579,Atomic Physics,off,1,1,correct,pass1,,4096,,limit,0
+579,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+579,Atomic Physics,sft,1,1,correct,fullread,5139,286,natural,eos,0
+591,Atomic Physics,grpo,0,0,incorrect,pass1,8192,365,forced,eos,0
+591,Atomic Physics,off,0,0,incorrect,pass1,,945,,eos,0
+591,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+591,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+593,Atomic Physics,grpo,1,1,correct,fullread,5852,206,natural,eos,0
+593,Atomic Physics,off,1,1,correct,pass1,,1564,,eos,0
+593,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+593,Atomic Physics,sft,1,1,correct,fullread,8192,227,forced,eos,0
+618,Atomic Physics,grpo,0,1,correct,fullread,8192,489,forced,eos,0
+618,Atomic Physics,off,0,1,correct,fullread,,706,,eos,0
+618,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+618,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+622,Atomic Physics,grpo,0,0,correct,pass1,8192,20,forced,eos,0
+622,Atomic Physics,off,1,1,incorrect,pass2,,1441,,eos,0
+622,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+622,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+623,Atomic Physics,grpo,0,0,incorrect,fullread,8192,1190,forced,eos,1
+623,Atomic Physics,off,1,1,correct,pass1,,835,,eos,0
+623,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+623,Atomic Physics,sft,1,1,correct,pass1,5834,279,natural,eos,0
+641,Atomic Physics,grpo,0,0,incorrect,pass1,8192,610,forced,eos,0
+641,Atomic Physics,off,0,0,correct,pass2,,4096,,limit,0
+641,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+641,Atomic Physics,sft,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+655,Atomic Physics,grpo,1,1,correct,pass1,3788,231,natural,eos,0
+655,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+655,Atomic Physics,on,1,1,correct,fullread,8192,866,forced,eos,0
+655,Atomic Physics,sft,1,1,correct,fullread,4442,201,natural,eos,0
+666,Atomic Physics,grpo,0,0,incorrect,fullread,8192,406,forced,eos,0
+666,Atomic Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+666,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+666,Atomic Physics,sft,0,0,incorrect,pass1,8192,774,forced,eos,0
+676,Atomic Physics,grpo,1,1,correct,pass1,8192,393,forced,eos,0
+676,Atomic Physics,off,1,1,correct,pass1,,2696,,eos,0
+676,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+676,Atomic Physics,sft,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+677,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+677,Atomic Physics,off,0,0,incorrect,pass1,,1611,,eos,0
+677,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+677,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+679,Atomic Physics,grpo,1,1,correct,pass1,8192,262,forced,eos,0
+679,Atomic Physics,off,0,1,correct,fullread,,845,,eos,0
+679,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+679,Atomic Physics,sft,0,1,correct,pass1,8192,260,forced,eos,0
+681,Atomic Physics,grpo,0,1,correct,pass1,5989,178,natural,eos,0
+681,Atomic Physics,off,0,1,correct,pass1,,484,,eos,0
+681,Atomic Physics,on,0,1,correct,pass1,8192,642,forced,eos,0
+681,Atomic Physics,sft,1,1,correct,fullread,1462,166,natural,eos,0
+689,Atomic Physics,grpo,1,1,correct,pass1,8192,498,forced,eos,0
+689,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+689,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+689,Atomic Physics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+711,Atomic Physics,grpo,0,0,incorrect,pass1,1325,391,natural,eos,0
+711,Atomic Physics,off,0,0,incorrect,pass1,,1119,,eos,0
+711,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+711,Atomic Physics,sft,0,0,incorrect,pass2,8192,232,forced,eos,0
+712,Atomic Physics,grpo,0,1,correct,fullread,567,226,natural,eos,0
+712,Atomic Physics,off,0,1,correct,fullread,,415,,eos,0
+712,Atomic Physics,on,0,1,correct,pass1,8192,415,forced,eos,0
+712,Atomic Physics,sft,0,1,correct,pass1,1091,226,natural,eos,0
+720,Atomic Physics,grpo,1,1,correct,fullread,8130,394,natural,eos,0
+720,Atomic Physics,off,0,0,incorrect,pass1,,1011,,eos,0
+720,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+720,Atomic Physics,sft,1,1,correct,pass1,6939,402,natural,eos,0
+753,Atomic Physics,grpo,0,1,correct,pass1,1412,334,natural,eos,0
+753,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+753,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+753,Atomic Physics,sft,0,0,incorrect,pass1,8192,353,forced,eos,0
+778,Atomic Physics,grpo,0,0,incorrect,pass1,8192,1280,forced,eos,0
+778,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+778,Atomic Physics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+778,Atomic Physics,sft,0,0,incorrect,pass1,8192,999,forced,eos,0
+782,Atomic Physics,grpo,0,0,incorrect,pass1,4684,272,natural,eos,0
+782,Atomic Physics,off,1,1,correct,pass1,,3882,,eos,0
+782,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+782,Atomic Physics,sft,1,1,correct,pass1,8192,8,forced,eos,0
+809,Atomic Physics,grpo,1,1,correct,pass1,4460,183,natural,eos,0
+809,Atomic Physics,off,0,0,incorrect,pass2,,3351,,word,0
+809,Atomic Physics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+809,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+835,Atomic Physics,grpo,1,1,correct,pass1,8192,431,forced,eos,0
+835,Atomic Physics,off,1,1,correct,pass1,,1986,,eos,0
+835,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+835,Atomic Physics,sft,1,1,correct,fullread,8192,3141,forced,eos,1
+843,Atomic Physics,grpo,0,1,correct,fullread,630,241,natural,eos,0
+843,Atomic Physics,off,1,1,correct,pass1,,442,,eos,0
+843,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+843,Atomic Physics,sft,1,1,correct,pass1,1892,166,natural,eos,0
+867,Atomic Physics,grpo,1,1,correct,pass1,4819,506,natural,eos,0
+867,Atomic Physics,off,1,1,correct,pass1,,1182,,eos,0
+867,Atomic Physics,on,1,1,correct,pass1,8192,1086,forced,eos,0
+867,Atomic Physics,sft,1,1,correct,pass1,8192,374,forced,eos,1
+869,Atomic Physics,grpo,1,1,correct,pass1,910,125,natural,eos,0
+869,Atomic Physics,off,1,1,correct,fullread,,517,,eos,0
+869,Atomic Physics,on,1,1,correct,pass1,8192,622,forced,eos,0
+869,Atomic Physics,sft,1,1,correct,pass1,445,115,natural,eos,0
+898,Atomic Physics,grpo,1,0,incorrect,pass1,7742,628,natural,eos,0
+898,Atomic Physics,off,1,1,correct,pass1,,1951,,eos,0
+898,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+898,Atomic Physics,sft,1,0,incorrect,fullread,8192,814,forced,eos,0
+900,Atomic Physics,grpo,1,1,correct,fullread,843,278,natural,eos,0
+900,Atomic Physics,off,1,1,correct,pass1,,558,,eos,0
+900,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+900,Atomic Physics,sft,1,1,correct,pass1,8192,222,forced,eos,0
+908,Atomic Physics,grpo,0,0,incorrect,fullread,4871,288,natural,eos,0
+908,Atomic Physics,off,1,1,correct,pass1,,2106,,eos,0
+908,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+908,Atomic Physics,sft,0,0,incorrect,pass1,5578,353,natural,eos,0
+912,Atomic Physics,grpo,1,1,correct,fullread,8192,1903,forced,eos,1
+912,Atomic Physics,off,1,1,correct,fullread,,689,,eos,0
+912,Atomic Physics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+912,Atomic Physics,sft,1,1,correct,pass1,5185,349,natural,eos,0
+920,Atomic Physics,grpo,0,1,correct,pass2,3643,333,natural,eos,0
+920,Atomic Physics,off,0,0,incorrect,pass1,,822,,eos,0
+920,Atomic Physics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+920,Atomic Physics,sft,0,0,correct,pass2,5298,354,natural,eos,0
+922,Atomic Physics,grpo,0,0,incorrect,pass1,8192,114,forced,eos,0
+922,Atomic Physics,off,1,1,correct,pass1,,577,,eos,0
+922,Atomic Physics,on,0,0,incorrect,fullread,8192,816,forced,eos,0
+922,Atomic Physics,sft,1,1,correct,fullread,4309,203,natural,eos,0
+926,Atomic Physics,grpo,1,1,correct,fullread,8192,526,forced,eos,0
+926,Atomic Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+926,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+926,Atomic Physics,sft,0,0,incorrect,pass1,8192,697,forced,eos,0
+933,Atomic Physics,grpo,0,0,incorrect,pass1,555,381,natural,eos,0
+933,Atomic Physics,off,1,1,correct,pass1,,730,,eos,0
+933,Atomic Physics,on,1,1,correct,fullread,8192,814,forced,eos,0
+933,Atomic Physics,sft,0,0,incorrect,pass1,928,208,natural,eos,0
+939,Atomic Physics,grpo,0,0,incorrect,pass1,6633,520,natural,eos,0
+939,Atomic Physics,off,0,0,incorrect,pass1,,959,,eos,0
+939,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+939,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+941,Atomic Physics,grpo,0,1,correct,pass1,3922,357,natural,eos,0
+941,Atomic Physics,off,0,0,incorrect,pass1,,1217,,eos,0
+941,Atomic Physics,on,1,1,correct,fullread,8192,4096,forced,answer_cap,0
+941,Atomic Physics,sft,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+944,Atomic Physics,grpo,1,1,correct,pass1,8192,194,forced,eos,0
+944,Atomic Physics,off,0,1,correct,pass1,,1198,,eos,0
+944,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+944,Atomic Physics,sft,1,1,correct,pass1,8192,188,forced,eos,0
+948,Atomic Physics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+948,Atomic Physics,off,1,1,incorrect,pass2,,694,,eos,0
+948,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+948,Atomic Physics,sft,0,0,correct,fullread,8192,364,forced,eos,0
+968,Atomic Physics,grpo,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+968,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+968,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+968,Atomic Physics,sft,1,1,correct,pass1,7438,345,natural,eos,0
+989,Atomic Physics,grpo,0,1,correct,fullread,8192,1605,forced,eos,1
+989,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+989,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+989,Atomic Physics,sft,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+1000,Atomic Physics,grpo,1,1,correct,pass1,5022,185,natural,eos,0
+1000,Atomic Physics,off,1,1,correct,pass1,,533,,eos,0
+1000,Atomic Physics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+1000,Atomic Physics,sft,1,1,correct,fullread,3223,228,natural,eos,0
+1010,Atomic Physics,grpo,0,0,incorrect,pass2,8192,301,forced,eos,0
+1010,Atomic Physics,off,0,0,incorrect,pass2,,1460,,eos,0
+1010,Atomic Physics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+1010,Atomic Physics,sft,0,0,incorrect,fullread,8192,197,forced,eos,0
+1042,Atomic Physics,grpo,0,0,incorrect,pass1,8192,307,forced,eos,0
+1042,Atomic Physics,off,1,1,incorrect,pass2,,1557,,eos,0
+1042,Atomic Physics,on,1,1,correct,fullread,8192,951,forced,eos,0
+1042,Atomic Physics,sft,0,0,incorrect,fullread,8192,377,forced,eos,0
+1051,Atomic Physics,grpo,1,1,correct,pass1,5799,374,natural,eos,0
+1051,Atomic Physics,off,1,1,incorrect,fullread,,1923,,eos,0
+1051,Atomic Physics,on,1,1,correct,pass1,8192,940,forced,eos,0
+1051,Atomic Physics,sft,1,1,incorrect,fullread,7495,227,natural,eos,0
+1066,Atomic Physics,grpo,1,1,correct,pass1,4341,401,natural,eos,0
+1066,Atomic Physics,off,0,0,incorrect,pass1,,2491,,eos,0
+1066,Atomic Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1066,Atomic Physics,sft,1,1,correct,pass1,2721,389,natural,eos,0
+1068,Atomic Physics,grpo,0,0,incorrect,pass1,8192,1084,forced,eos,0
+1068,Atomic Physics,off,0,0,incorrect,pass2,,1090,,eos,0
+1068,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1068,Atomic Physics,sft,0,0,incorrect,fullread,8192,1088,forced,eos,0
+1069,Atomic Physics,grpo,1,1,correct,fullread,5760,149,natural,eos,0
+1069,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1069,Atomic Physics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+1069,Atomic Physics,sft,1,1,correct,pass1,7050,327,natural,eos,0
+1086,Atomic Physics,grpo,0,0,incorrect,fullread,8192,454,forced,eos,0
+1086,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1086,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1086,Atomic Physics,sft,0,0,incorrect,fullread,8192,939,forced,eos,0
+1087,Atomic Physics,grpo,1,0,incorrect,pass1,8192,653,forced,eos,0
+1087,Atomic Physics,off,1,1,correct,pass1,,1568,,eos,0
+1087,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1087,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1100,Atomic Physics,grpo,1,0,unscorable,fullread,8192,380,forced,eos,0
+1100,Atomic Physics,off,1,1,incorrect,pass2,,4096,,limit,0
+1100,Atomic Physics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+1100,Atomic Physics,sft,0,0,unscorable,pass2,8192,491,forced,eos,0
+1114,Atomic Physics,grpo,0,1,correct,pass1,8192,4096,forced,answer_cap,1
+1114,Atomic Physics,off,0,0,incorrect,pass1,,4096,,limit,0
+1114,Atomic Physics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+1114,Atomic Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1133,Atomic Physics,grpo,0,1,correct,pass1,5038,232,natural,eos,0
+1133,Atomic Physics,off,0,1,correct,pass1,,978,,eos,0
+1133,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1133,Atomic Physics,sft,0,1,correct,fullread,926,278,natural,eos,0
+1143,Atomic Physics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+1143,Atomic Physics,off,0,0,unscorable,fullread,,4096,,limit,0
+1143,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1143,Atomic Physics,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+1144,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1144,Atomic Physics,off,0,0,correct,pass1,,1603,,eos,0
+1144,Atomic Physics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+1144,Atomic Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1171,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1171,Atomic Physics,off,0,1,correct,pass2,,3132,,eos,0
+1171,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1171,Atomic Physics,sft,0,0,incorrect,fullread,8192,890,forced,eos,0
+1173,Atomic Physics,grpo,1,1,correct,pass1,2299,259,natural,eos,0
+1173,Atomic Physics,off,0,1,incorrect,pass2,,4096,,limit,0
+1173,Atomic Physics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1173,Atomic Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1204,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1204,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1204,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1204,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1212,Atomic Physics,grpo,0,0,incorrect,pass1,8192,531,forced,eos,0
+1212,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1212,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1212,Atomic Physics,sft,0,0,incorrect,pass1,8192,374,forced,eos,0
+1218,Atomic Physics,grpo,1,1,correct,pass1,666,190,natural,eos,0
+1218,Atomic Physics,off,0,1,correct,pass1,,2265,,eos,0
+1218,Atomic Physics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1218,Atomic Physics,sft,1,1,correct,fullread,713,236,natural,eos,0
+1244,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1244,Atomic Physics,off,0,,incorrect,pass1,,4096,,limit,0
+1244,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1244,Atomic Physics,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+1250,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1250,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1250,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1250,Atomic Physics,sft,0,0,incorrect,pass1,8192,583,forced,eos,0
+1255,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1255,Atomic Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+1255,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1255,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1263,Atomic Physics,grpo,1,1,correct,pass1,1309,178,natural,eos,0
+1263,Atomic Physics,off,1,1,correct,fullread,,718,,eos,0
+1263,Atomic Physics,on,1,1,correct,fullread,8192,2175,forced,eos,0
+1263,Atomic Physics,sft,1,1,correct,pass1,2340,242,natural,eos,0
+1307,Atomic Physics,grpo,0,0,incorrect,pass1,8192,484,forced,eos,0
+1307,Atomic Physics,off,0,0,incorrect,pass1,,2214,,eos,0
+1307,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1307,Atomic Physics,sft,0,0,incorrect,fullread,8192,538,forced,eos,0
+1336,Atomic Physics,grpo,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+1336,Atomic Physics,off,0,1,correct,pass1,,1886,,eos,0
+1336,Atomic Physics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+1336,Atomic Physics,sft,0,1,correct,pass1,6514,367,natural,eos,0
+1339,Atomic Physics,grpo,1,1,correct,pass1,5866,229,natural,eos,0
+1339,Atomic Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+1339,Atomic Physics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+1339,Atomic Physics,sft,1,1,correct,pass1,4414,217,natural,eos,0
+1353,Atomic Physics,grpo,0,0,incorrect,pass1,8192,340,forced,eos,0
+1353,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1353,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1353,Atomic Physics,sft,0,0,incorrect,fullread,8192,501,forced,eos,0
+1395,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1395,Atomic Physics,off,0,0,incorrect,pass1,,2267,,eos,0
+1395,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1395,Atomic Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1399,Relativity,grpo,0,0,incorrect,pass2,8192,522,forced,eos,0
+1399,Relativity,off,0,0,incorrect,pass2,,4096,,limit,0
+1399,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1399,Relativity,sft,0,0,incorrect,pass2,8192,1058,forced,eos,0
+1409,Atomic Physics,grpo,0,0,incorrect,fullread,8192,1218,forced,eos,0
+1409,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1409,Atomic Physics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+1409,Atomic Physics,sft,0,0,incorrect,pass1,8192,146,forced,eos,0
+1424,Atomic Physics,grpo,1,1,correct,pass1,4286,215,natural,eos,0
+1424,Atomic Physics,off,1,1,correct,fullread,,4096,,limit,0
+1424,Atomic Physics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1424,Atomic Physics,sft,1,1,correct,pass1,3947,188,natural,eos,0
+1429,Atomic Physics,grpo,0,0,correct,pass2,7770,460,natural,eos,0
+1429,Atomic Physics,off,0,1,correct,fullread,,865,,eos,0
+1429,Atomic Physics,on,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+1429,Atomic Physics,sft,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1433,Atomic Physics,grpo,0,1,correct,fullread,8192,2209,forced,eos,1
+1433,Atomic Physics,off,0,0,correct,fullread,,4096,,limit,0
+1433,Atomic Physics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+1433,Atomic Physics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1435,Atomic Physics,grpo,0,0,incorrect,pass2,8192,410,forced,eos,0
+1435,Atomic Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+1435,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1435,Atomic Physics,sft,0,0,incorrect,pass2,8192,696,forced,eos,0
+1440,Atomic Physics,grpo,0,0,incorrect,fullread,8192,516,forced,eos,0
+1440,Atomic Physics,off,0,,incorrect,fullread,,2395,,eos,0
+1440,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1440,Atomic Physics,sft,0,0,incorrect,pass1,8192,904,forced,eos,0
+1452,Relativity,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1452,Relativity,off,0,0,incorrect,fullread,,4096,,limit,0
+1452,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1452,Relativity,sft,0,0,incorrect,pass1,8192,850,forced,eos,0
+1467,Atomic Physics,grpo,0,0,incorrect,pass1,8192,2089,forced,eos,1
+1467,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1467,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1467,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1471,Atomic Physics,grpo,0,0,incorrect,pass2,8192,972,forced,eos,1
+1471,Atomic Physics,off,0,0,incorrect,pass2,,2996,,eos,0
+1471,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1471,Atomic Physics,sft,0,0,incorrect,pass2,8192,1080,forced,eos,0
+1475,Atomic Physics,grpo,0,0,incorrect,pass1,8192,3128,forced,eos,1
+1475,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1475,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1475,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1489,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1489,Atomic Physics,off,1,1,correct,fullread,,3203,,eos,0
+1489,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1489,Atomic Physics,sft,0,0,incorrect,pass1,8192,492,forced,eos,0
+1494,Atomic Physics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1494,Atomic Physics,off,0,0,incorrect,pass1,,1308,,eos,0
+1494,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1494,Atomic Physics,sft,0,0,incorrect,pass1,8192,263,forced,eos,0
+1495,Atomic Physics,grpo,0,0,incorrect,pass1,8192,432,forced,eos,0
+1495,Atomic Physics,off,0,0,incorrect,fullread,,1073,,eos,0
+1495,Atomic Physics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+1495,Atomic Physics,sft,0,0,incorrect,pass1,8192,500,forced,eos,0
+1498,Atomic Physics,grpo,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+1498,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1498,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1498,Atomic Physics,sft,0,0,incorrect,fullread,8192,706,forced,eos,0
+1504,Atomic Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1504,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1504,Atomic Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1504,Atomic Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1505,Atomic Physics,grpo,1,1,correct,pass1,8192,407,forced,eos,0
+1505,Atomic Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+1505,Atomic Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1505,Atomic Physics,sft,1,1,correct,pass1,8192,288,forced,eos,0
+1507,Relativity,grpo,1,1,correct,pass1,8192,342,forced,eos,0
+1507,Relativity,off,1,1,correct,pass1,,635,,eos,0
+1507,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1507,Relativity,sft,1,1,correct,fullread,8192,577,forced,eos,0
+1541,Classical Mechanics,grpo,0,1,correct,fullread,3274,196,natural,eos,0
+1541,Classical Mechanics,off,0,1,correct,pass1,,516,,eos,0
+1541,Classical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1541,Classical Mechanics,sft,0,1,correct,fullread,2015,381,natural,eos,0
+1576,Classical Mechanics,grpo,1,1,correct,pass1,1959,229,natural,eos,0
+1576,Classical Mechanics,off,1,1,correct,pass1,,562,,eos,0
+1576,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1576,Classical Mechanics,sft,1,1,correct,pass1,3261,240,natural,eos,0
+1580,Classical Mechanics,grpo,0,0,incorrect,pass1,1547,296,natural,eos,0
+1580,Classical Mechanics,off,1,1,correct,pass1,,749,,eos,0
+1580,Classical Mechanics,on,1,1,correct,pass1,8192,1002,forced,eos,0
+1580,Classical Mechanics,sft,0,0,incorrect,pass1,8192,1374,forced,eos,1
+1586,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,812,forced,eos,0
+1586,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+1586,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1586,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1587,Classical Mechanics,grpo,1,1,correct,fullread,8192,388,forced,eos,0
+1587,Classical Mechanics,off,0,0,incorrect,pass1,,756,,eos,0
+1587,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1587,Classical Mechanics,sft,1,1,correct,pass1,8192,479,forced,eos,0
+1599,Classical Mechanics,grpo,1,1,correct,pass1,2981,283,natural,eos,0
+1599,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+1599,Classical Mechanics,on,1,1,correct,pass1,8192,1061,forced,eos,0
+1599,Classical Mechanics,sft,1,1,correct,pass1,8192,219,forced,eos,0
+1610,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,314,forced,eos,0
+1610,Classical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+1610,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,1
+1610,Classical Mechanics,sft,0,1,correct,pass1,8192,383,forced,eos,0
+1612,Classical Mechanics,grpo,1,1,correct,pass1,1029,305,natural,eos,0
+1612,Classical Mechanics,off,1,1,correct,fullread,,901,,eos,0
+1612,Classical Mechanics,on,1,1,correct,pass1,8192,664,forced,eos,0
+1612,Classical Mechanics,sft,1,1,correct,pass1,1280,220,natural,eos,0
+1622,Classical Mechanics,grpo,1,1,correct,pass1,7573,225,natural,eos,0
+1622,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1622,Classical Mechanics,on,1,1,correct,pass1,8192,405,forced,eos,0
+1622,Classical Mechanics,sft,1,1,correct,pass1,7528,220,natural,eos,0
+1638,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1638,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1638,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1638,Classical Mechanics,sft,0,0,incorrect,fullread,8192,248,forced,eos,1
+1645,Classical Mechanics,grpo,1,1,correct,pass1,5753,360,natural,eos,0
+1645,Classical Mechanics,off,1,1,correct,fullread,,1849,,eos,0
+1645,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1645,Classical Mechanics,sft,1,1,correct,pass1,7481,365,natural,eos,0
+1652,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,982,forced,eos,0
+1652,Classical Mechanics,off,0,1,correct,pass2,,4096,,limit,0
+1652,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1652,Classical Mechanics,sft,0,0,incorrect,fullread,8192,729,forced,eos,0
+1667,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,440,forced,eos,0
+1667,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+1667,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1667,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1738,Classical Mechanics,grpo,0,1,correct,pass1,8192,650,forced,eos,0
+1738,Classical Mechanics,off,0,0,incorrect,pass1,,1600,,eos,0
+1738,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1738,Classical Mechanics,sft,0,1,correct,pass1,8192,1366,forced,eos,1
+1739,Classical Mechanics,grpo,0,0,incorrect,pass2,6161,510,natural,eos,0
+1739,Classical Mechanics,off,0,0,incorrect,pass1,,2093,,eos,0
+1739,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1739,Classical Mechanics,sft,0,0,incorrect,pass2,7846,541,natural,eos,0
+1744,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,355,forced,eos,0
+1744,Classical Mechanics,off,0,1,correct,pass1,,3016,,eos,0
+1744,Classical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1744,Classical Mechanics,sft,0,0,correct,pass1,8192,632,forced,eos,0
+1749,Classical Mechanics,grpo,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+1749,Classical Mechanics,off,0,1,correct,pass1,,2200,,eos,0
+1749,Classical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1749,Classical Mechanics,sft,0,1,correct,fullread,7173,516,natural,eos,0
+1759,Classical Mechanics,grpo,1,0,incorrect,pass1,8192,2670,forced,eos,1
+1759,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1759,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1759,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1769,Theoretical Mechanics,grpo,1,1,correct,pass1,3317,264,natural,eos,0
+1769,Theoretical Mechanics,off,1,1,correct,pass1,,1567,,eos,0
+1769,Theoretical Mechanics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+1769,Theoretical Mechanics,sft,1,1,correct,pass1,3279,382,natural,eos,0
+1791,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,268,forced,eos,0
+1791,Theoretical Mechanics,off,0,0,incorrect,pass1,,912,,eos,0
+1791,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1791,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1797,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,364,forced,eos,0
+1797,Classical Mechanics,off,0,0,incorrect,pass1,,3994,,eos,0
+1797,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1797,Classical Mechanics,sft,0,0,incorrect,fullread,8192,467,forced,eos,0
+1807,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,263,forced,eos,0
+1807,Theoretical Mechanics,off,0,0,incorrect,pass2,,1374,,eos,0
+1807,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1807,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,1120,forced,eos,0
+1821,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1821,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+1821,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1821,Classical Mechanics,sft,0,0,incorrect,pass1,8192,613,forced,eos,0
+1830,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1830,Classical Mechanics,off,0,,incorrect,pass1,,4096,,limit,0
+1830,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1830,Classical Mechanics,sft,0,0,incorrect,fullread,8192,483,forced,eos,0
+1844,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1844,Classical Mechanics,off,0,0,correct,pass1,,4096,,limit,0
+1844,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1844,Classical Mechanics,sft,0,0,incorrect,pass1,8192,449,forced,eos,0
+1863,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1863,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1863,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1863,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1867,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,781,forced,eos,0
+1867,Theoretical Mechanics,off,0,0,incorrect,pass1,,1425,,eos,0
+1867,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1867,Theoretical Mechanics,sft,0,1,incorrect,pass1,8192,754,forced,eos,0
+1870,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,757,forced,eos,0
+1870,Theoretical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+1870,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1870,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1899,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,864,forced,eos,1
+1899,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1899,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1899,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,2617,forced,eos,1
+1914,Relativity,grpo,1,1,correct,pass1,8192,405,forced,eos,0
+1914,Relativity,off,1,1,correct,pass1,,1329,,eos,0
+1914,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1914,Relativity,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+1956,Relativity,grpo,1,1,correct,pass1,2531,438,natural,eos,0
+1956,Relativity,off,1,1,correct,pass1,,1400,,eos,0
+1956,Relativity,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+1956,Relativity,sft,1,1,correct,pass1,8192,468,forced,eos,0
+1969,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,2371,forced,eos,0
+1969,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1969,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1969,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1974,Relativity,grpo,1,1,correct,fullread,8192,403,forced,eos,0
+1974,Relativity,off,0,0,correct,pass2,,4096,,limit,0
+1974,Relativity,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+1974,Relativity,sft,0,0,incorrect,pass1,8192,528,forced,eos,0
+1984,Relativity,grpo,0,0,incorrect,pass1,8192,880,forced,eos,0
+1984,Relativity,off,1,1,correct,pass1,,4096,,limit,0
+1984,Relativity,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1984,Relativity,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1988,Relativity,grpo,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+1988,Relativity,off,0,0,correct,pass2,,4096,,limit,0
+1988,Relativity,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+1988,Relativity,sft,0,1,correct,pass1,8192,773,forced,eos,0
+1996,Classical Mechanics,grpo,0,1,correct,pass2,8192,595,forced,eos,1
+1996,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1996,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1996,Classical Mechanics,sft,0,0,incorrect,pass1,8192,543,forced,eos,0
+1997,Classical Mechanics,grpo,1,1,correct,pass1,772,225,natural,eos,0
+1997,Classical Mechanics,off,1,1,correct,pass1,,966,,eos,0
+1997,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1997,Classical Mechanics,sft,1,1,correct,pass1,2086,194,natural,eos,0
+1998,Theoretical Mechanics,grpo,0,1,correct,pass1,8192,389,forced,eos,1
+1998,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+1998,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+1998,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2019,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,1107,forced,eos,0
+2019,Theoretical Mechanics,off,0,0,incorrect,pass1,,1670,,eos,0
+2019,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2019,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2031,Classical Mechanics,grpo,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+2031,Classical Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+2031,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2031,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2050,Classical Mechanics,grpo,0,1,incorrect,fullread,8192,436,forced,eos,0
+2050,Classical Mechanics,off,0,0,incorrect,pass1,,928,,eos,0
+2050,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2050,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2052,Classical Mechanics,grpo,0,1,correct,pass1,8192,398,forced,eos,0
+2052,Classical Mechanics,off,0,1,correct,fullread,,1255,,eos,0
+2052,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2052,Classical Mechanics,sft,0,0,incorrect,pass1,8192,577,forced,eos,0
+2068,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,291,forced,eos,0
+2068,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2068,Classical Mechanics,on,0,0,unscorable,pass2,8192,3997,forced,eos,1
+2068,Classical Mechanics,sft,0,0,unscorable,pass2,8192,152,forced,eos,0
+2124,Classical Mechanics,grpo,1,1,correct,pass1,8192,1356,forced,eos,0
+2124,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2124,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2124,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2141,Classical Mechanics,grpo,1,1,correct,pass1,1628,361,natural,eos,0
+2141,Classical Mechanics,off,0,0,incorrect,pass1,,1065,,eos,0
+2141,Classical Mechanics,on,1,1,correct,pass1,8192,1167,forced,eos,0
+2141,Classical Mechanics,sft,1,1,correct,pass1,6609,485,natural,eos,0
+2146,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,449,forced,eos,0
+2146,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2146,Classical Mechanics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2146,Classical Mechanics,sft,0,0,incorrect,pass1,8192,325,forced,eos,0
+2150,Theoretical Mechanics,grpo,0,0,incorrect,pass1,1779,417,natural,eos,0
+2150,Theoretical Mechanics,off,1,1,correct,pass1,,1359,,eos,0
+2150,Theoretical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2150,Theoretical Mechanics,sft,1,1,correct,pass1,3263,516,natural,eos,0
+2152,Relativity,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2152,Relativity,off,0,0,incorrect,pass2,,4096,,limit,0
+2152,Relativity,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2152,Relativity,sft,0,0,incorrect,pass1,8192,1027,forced,eos,0
+2162,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2162,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2162,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2162,Classical Mechanics,sft,0,0,incorrect,pass1,8192,2639,forced,eos,1
+2179,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,318,forced,eos,0
+2179,Theoretical Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+2179,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2179,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,352,forced,eos,0
+2190,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,568,forced,eos,0
+2190,Theoretical Mechanics,off,0,,incorrect,pass2,,4096,,limit,0
+2190,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2190,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2193,Relativity,grpo,1,1,correct,pass1,8192,501,forced,eos,1
+2193,Relativity,off,1,1,correct,pass1,,1624,,eos,0
+2193,Relativity,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+2193,Relativity,sft,0,1,correct,pass1,8192,494,forced,eos,1
+2205,Classical Mechanics,grpo,0,1,unscorable,fullread,8192,601,forced,eos,0
+2205,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2205,Classical Mechanics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+2205,Classical Mechanics,sft,0,1,unscorable,fullread,8192,405,forced,eos,0
+2207,Classical Mechanics,grpo,0,0,incorrect,pass1,6581,354,natural,eos,0
+2207,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2207,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2207,Classical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2214,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,414,forced,eos,0
+2214,Classical Mechanics,off,0,0,unscorable,pass2,,4096,,limit,0
+2214,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2214,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2228,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,275,forced,eos,0
+2228,Classical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+2228,Classical Mechanics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2228,Classical Mechanics,sft,0,1,unscorable,pass2,8192,316,forced,eos,0
+2230,Classical Mechanics,grpo,0,0,incorrect,pass1,7585,207,natural,eos,0
+2230,Classical Mechanics,off,0,0,unscorable,pass2,,1606,,eos,0
+2230,Classical Mechanics,on,0,1,unscorable,pass2,8192,4096,forced,answer_cap,0
+2230,Classical Mechanics,sft,0,1,unscorable,fullread,8192,318,forced,eos,0
+2239,Classical Mechanics,grpo,1,0,incorrect,pass1,5548,270,natural,eos,0
+2239,Classical Mechanics,off,1,1,incorrect,pass1,,862,,eos,0
+2239,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2239,Classical Mechanics,sft,1,1,correct,pass1,8192,225,forced,eos,0
+2245,Classical Mechanics,grpo,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+2245,Classical Mechanics,off,0,0,incorrect,pass1,,982,,eos,0
+2245,Classical Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+2245,Classical Mechanics,sft,0,0,incorrect,pass1,3612,359,natural,eos,0
+2249,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2249,Classical Mechanics,off,0,0,incorrect,fullread,,588,,eos,0
+2249,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2249,Classical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2259,Classical Mechanics,grpo,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2259,Classical Mechanics,off,0,,incorrect,pass2,,4096,,limit,0
+2259,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2259,Classical Mechanics,sft,0,0,correct,pass2,8192,460,forced,eos,0
+2265,Classical Mechanics,grpo,0,1,correct,fullread,4216,352,natural,eos,0
+2265,Classical Mechanics,off,0,1,correct,pass1,,862,,eos,0
+2265,Classical Mechanics,on,0,1,correct,pass1,8192,946,forced,eos,0
+2265,Classical Mechanics,sft,0,1,incorrect,pass2,971,287,natural,eos,0
+2268,Classical Mechanics,grpo,0,0,incorrect,fullread,2488,233,natural,eos,0
+2268,Classical Mechanics,off,0,0,incorrect,pass1,,1331,,eos,0
+2268,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2268,Classical Mechanics,sft,0,0,incorrect,pass1,8192,546,forced,eos,0
+2270,Relativity,grpo,1,1,correct,pass1,8192,593,forced,eos,1
+2270,Relativity,off,1,1,correct,pass1,,2546,,eos,0
+2270,Relativity,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+2270,Relativity,sft,0,1,correct,pass1,8192,727,forced,eos,0
+2274,Classical Mechanics,grpo,0,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+2274,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2274,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2274,Classical Mechanics,sft,0,0,incorrect,pass1,8192,614,forced,eos,0
+2290,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,487,forced,eos,0
+2290,Classical Mechanics,off,0,0,unscorable,fullread,,4096,,limit,0
+2290,Classical Mechanics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+2290,Classical Mechanics,sft,0,0,incorrect,pass1,8192,252,forced,eos,0
+2294,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,373,forced,eos,0
+2294,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2294,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2294,Classical Mechanics,sft,0,0,incorrect,pass1,8192,562,forced,eos,0
+2299,Classical Mechanics,grpo,0,0,incorrect,pass2,4567,142,natural,eos,0
+2299,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2299,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2299,Classical Mechanics,sft,0,0,incorrect,pass2,7109,155,natural,eos,0
+2318,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,359,forced,eos,0
+2318,Classical Mechanics,off,0,0,incorrect,fullread,,1125,,eos,0
+2318,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2318,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2330,Classical Mechanics,grpo,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+2330,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2330,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2330,Classical Mechanics,sft,0,0,unscorable,pass2,8192,887,forced,eos,0
+2341,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2341,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2341,Theoretical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2341,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,492,forced,eos,0
+2367,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,854,forced,eos,0
+2367,Classical Mechanics,off,0,0,incorrect,pass1,,1584,,eos,0
+2367,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2367,Classical Mechanics,sft,0,0,incorrect,pass1,8192,610,forced,eos,0
+2382,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2382,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2382,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2382,Classical Mechanics,sft,0,0,incorrect,pass1,8192,425,forced,eos,1
+2389,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2389,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2389,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2389,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,371,forced,eos,0
+2390,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,851,forced,eos,0
+2390,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2390,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2390,Classical Mechanics,sft,0,0,incorrect,pass2,8192,1058,forced,eos,1
+2409,Relativity,grpo,0,1,correct,pass1,7219,404,natural,eos,0
+2409,Relativity,off,0,0,incorrect,fullread,,4096,,limit,0
+2409,Relativity,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2409,Relativity,sft,0,1,correct,pass1,8192,345,forced,eos,0
+2414,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2414,Classical Mechanics,off,0,,incorrect,pass1,,1093,,eos,0
+2414,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2414,Classical Mechanics,sft,0,0,incorrect,pass1,8192,704,forced,eos,0
+2421,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2421,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2421,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2421,Classical Mechanics,sft,0,0,incorrect,pass1,8192,1360,forced,eos,0
+2438,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2438,Theoretical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2438,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2438,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2441,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2441,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2441,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2441,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,1794,forced,eos,1
+2446,Relativity,grpo,0,1,correct,pass1,8192,486,forced,eos,0
+2446,Relativity,off,0,0,incorrect,pass2,,4096,,limit,0
+2446,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2446,Relativity,sft,1,1,correct,pass1,8192,425,forced,eos,0
+2447,Classical Mechanics,grpo,0,1,incorrect,pass1,8192,527,forced,eos,0
+2447,Classical Mechanics,off,0,0,incorrect,pass1,,3683,,eos,0
+2447,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2447,Classical Mechanics,sft,0,0,incorrect,pass1,8192,848,forced,eos,0
+2453,Relativity,grpo,0,1,correct,fullread,8192,238,forced,eos,0
+2453,Relativity,off,0,1,correct,fullread,,791,,eos,0
+2453,Relativity,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2453,Relativity,sft,0,1,correct,pass1,8192,473,forced,eos,0
+2466,Relativity,grpo,0,0,incorrect,pass1,1590,200,natural,eos,0
+2466,Relativity,off,0,0,incorrect,pass1,,491,,eos,0
+2466,Relativity,on,0,0,incorrect,pass1,8192,869,forced,eos,0
+2466,Relativity,sft,0,0,incorrect,fullread,2167,257,natural,eos,0
+2469,Relativity,grpo,0,0,incorrect,fullread,2394,279,natural,eos,0
+2469,Relativity,off,0,0,incorrect,pass2,,590,,eos,0
+2469,Relativity,on,0,0,incorrect,pass2,8192,737,forced,eos,0
+2469,Relativity,sft,0,0,incorrect,pass2,1009,286,natural,eos,0
+2479,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,630,forced,eos,0
+2479,Theoretical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2479,Theoretical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2479,Theoretical Mechanics,sft,0,1,correct,fullread,8192,209,forced,eos,0
+2481,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,184,forced,eos,0
+2481,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2481,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2481,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,1080,forced,eos,0
+2482,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,414,forced,eos,0
+2482,Theoretical Mechanics,off,0,0,incorrect,pass1,,1612,,eos,0
+2482,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2482,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,285,forced,eos,0
+2497,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,1614,forced,eos,0
+2497,Theoretical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2497,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2497,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,868,forced,eos,0
+2527,Relativity,grpo,0,0,incorrect,fullread,8192,729,forced,eos,0
+2527,Relativity,off,0,0,incorrect,pass2,,4096,,limit,0
+2527,Relativity,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2527,Relativity,sft,0,0,incorrect,pass1,8192,1188,forced,eos,0
+2532,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2532,Classical Mechanics,off,0,0,incorrect,pass1,,2966,,eos,0
+2532,Classical Mechanics,on,0,0,incorrect,pass2,8192,1261,forced,eos,0
+2532,Classical Mechanics,sft,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2538,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,1138,forced,eos,0
+2538,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2538,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2538,Classical Mechanics,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2545,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2545,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2545,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2545,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2547,Relativity,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2547,Relativity,off,0,1,correct,fullread,,2484,,eos,0
+2547,Relativity,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2547,Relativity,sft,0,0,incorrect,pass2,8192,868,forced,eos,0
+2552,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,791,forced,eos,0
+2552,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2552,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2552,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2556,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,778,forced,eos,0
+2556,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2556,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2556,Classical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2558,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,407,forced,eos,0
+2558,Classical Mechanics,off,0,0,incorrect,fullread,,1722,,eos,0
+2558,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2558,Classical Mechanics,sft,0,0,incorrect,fullread,8192,464,forced,eos,0
+2576,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,237,forced,eos,0
+2576,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2576,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2576,Classical Mechanics,sft,0,0,incorrect,fullread,8192,769,forced,eos,0
+2589,Classical Mechanics,grpo,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2589,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2589,Classical Mechanics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2589,Classical Mechanics,sft,0,0,incorrect,pass1,8192,235,forced,eos,0
+2601,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,259,forced,eos,0
+2601,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2601,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2601,Classical Mechanics,sft,0,0,incorrect,pass1,8192,645,forced,eos,0
+2613,Classical Mechanics,grpo,0,1,correct,fullread,1060,465,natural,eos,0
+2613,Classical Mechanics,off,0,0,incorrect,pass1,,1117,,eos,0
+2613,Classical Mechanics,on,0,1,correct,fullread,8192,1160,forced,eos,0
+2613,Classical Mechanics,sft,0,1,correct,pass1,1531,455,natural,eos,0
+2619,Classical Mechanics,grpo,0,0,incorrect,pass1,5147,376,natural,eos,0
+2619,Classical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+2619,Classical Mechanics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2619,Classical Mechanics,sft,0,0,unscorable,pass2,8192,363,forced,eos,0
+2638,Classical Mechanics,grpo,1,0,incorrect,pass1,8192,400,forced,eos,0
+2638,Classical Mechanics,off,0,0,incorrect,fullread,,870,,eos,0
+2638,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2638,Classical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2652,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,188,forced,eos,0
+2652,Classical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+2652,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2652,Classical Mechanics,sft,0,0,incorrect,pass2,5908,273,natural,eos,0
+2653,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,360,forced,eos,0
+2653,Classical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+2653,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2653,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2655,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2655,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2655,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2655,Classical Mechanics,sft,0,0,incorrect,pass1,8192,355,forced,eos,0
+2664,Classical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2664,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2664,Classical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2664,Classical Mechanics,sft,0,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+2678,Theoretical Mechanics,grpo,1,1,correct,pass1,8192,695,forced,eos,0
+2678,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2678,Theoretical Mechanics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+2678,Theoretical Mechanics,sft,1,1,correct,pass1,7691,194,natural,eos,0
+2694,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,684,forced,eos,1
+2694,Classical Mechanics,off,0,0,incorrect,fullread,,1411,,eos,0
+2694,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2694,Classical Mechanics,sft,0,0,incorrect,pass1,8192,1332,forced,eos,0
+2695,Classical Mechanics,grpo,0,0,incorrect,pass1,8192,672,forced,eos,0
+2695,Classical Mechanics,off,0,0,incorrect,fullread,,1039,,eos,0
+2695,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2695,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2697,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,890,forced,eos,1
+2697,Theoretical Mechanics,off,0,0,unscorable,fullread,,4096,,limit,0
+2697,Theoretical Mechanics,on,0,0,unscorable,pass2,8192,4096,forced,answer_cap,0
+2697,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,3453,forced,eos,1
+2736,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,667,forced,eos,0
+2736,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2736,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2736,Classical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2738,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,961,forced,eos,1
+2738,Classical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2738,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2738,Classical Mechanics,sft,0,0,incorrect,pass2,8192,965,forced,eos,0
+2750,Classical Mechanics,grpo,0,0,incorrect,fullread,8192,256,forced,eos,0
+2750,Classical Mechanics,off,0,0,incorrect,pass1,,955,,eos,0
+2750,Classical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2750,Classical Mechanics,sft,0,0,incorrect,pass1,8192,480,forced,eos,0
+2755,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2755,Theoretical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+2755,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2755,Theoretical Mechanics,sft,0,0,incorrect,pass1,8192,1601,forced,eos,0
+2798,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2798,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2798,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2798,Theoretical Mechanics,sft,0,0,correct,pass2,8192,644,forced,eos,0
+2800,Theoretical Mechanics,grpo,0,0,incorrect,pass1,8192,280,forced,eos,0
+2800,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2800,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2800,Theoretical Mechanics,sft,0,0,incorrect,fullread,5519,399,natural,eos,0
+2802,Relativity,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2802,Relativity,off,0,0,incorrect,fullread,,2098,,eos,0
+2802,Relativity,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2802,Relativity,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2821,Theoretical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2821,Theoretical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2821,Theoretical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2821,Theoretical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2829,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2829,Theoretical Mechanics,off,0,1,incorrect,pass1,,749,,eos,0
+2829,Theoretical Mechanics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2829,Theoretical Mechanics,sft,0,0,incorrect,fullread,8192,246,forced,eos,0
+2849,Theoretical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2849,Theoretical Mechanics,off,0,0,incorrect,pass1,,880,,eos,0
+2849,Theoretical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2849,Theoretical Mechanics,sft,1,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+2853,Thermodynamics,grpo,1,1,correct,pass1,8192,522,forced,eos,0
+2853,Thermodynamics,off,1,1,correct,pass1,,1251,,eos,0
+2853,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2853,Thermodynamics,sft,1,1,correct,pass1,8192,371,forced,eos,0
+2868,Thermodynamics,grpo,1,1,correct,pass1,8192,626,forced,eos,0
+2868,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+2868,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2868,Thermodynamics,sft,1,1,correct,pass1,8192,373,forced,eos,0
+2881,Thermodynamics,grpo,1,1,correct,pass1,8192,742,forced,eos,0
+2881,Thermodynamics,off,1,1,correct,pass1,,4096,,limit,0
+2881,Thermodynamics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+2881,Thermodynamics,sft,0,1,correct,pass1,8192,3285,forced,eos,1
+2892,Thermodynamics,grpo,0,0,incorrect,pass1,8192,428,forced,eos,0
+2892,Thermodynamics,off,0,0,incorrect,pass1,,1698,,eos,0
+2892,Thermodynamics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2892,Thermodynamics,sft,0,0,incorrect,fullread,8192,534,forced,eos,0
+2894,Thermodynamics,grpo,0,1,correct,pass2,3336,165,natural,eos,0
+2894,Thermodynamics,off,0,1,correct,pass1,,1391,,eos,0
+2894,Thermodynamics,on,0,1,correct,pass1,8192,767,forced,eos,0
+2894,Thermodynamics,sft,0,1,correct,fullread,4694,160,natural,eos,0
+2913,Thermodynamics,grpo,0,1,correct,pass1,5287,147,natural,eos,0
+2913,Thermodynamics,off,0,1,correct,pass1,,492,,eos,0
+2913,Thermodynamics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+2913,Thermodynamics,sft,0,1,correct,pass1,3645,218,natural,eos,0
+2917,Thermodynamics,grpo,0,0,incorrect,fullread,8192,2160,forced,eos,0
+2917,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+2917,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2917,Thermodynamics,sft,0,0,incorrect,pass1,8192,759,forced,eos,0
+2925,Thermodynamics,grpo,0,0,incorrect,fullread,8192,1019,forced,eos,0
+2925,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+2925,Thermodynamics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2925,Thermodynamics,sft,0,0,incorrect,pass1,8192,30,forced,eos,0
+2929,Thermodynamics,grpo,0,0,incorrect,pass1,8192,441,forced,eos,0
+2929,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+2929,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2929,Thermodynamics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2933,Thermodynamics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+2933,Thermodynamics,off,0,0,incorrect,pass1,,1497,,eos,0
+2933,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2933,Thermodynamics,sft,0,0,incorrect,fullread,8192,471,forced,eos,0
+2938,Thermodynamics,grpo,0,0,incorrect,fullread,8192,490,forced,eos,0
+2938,Thermodynamics,off,0,,incorrect,pass2,,4096,,limit,0
+2938,Thermodynamics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+2938,Thermodynamics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+2953,Thermodynamics,grpo,0,0,incorrect,pass1,8192,985,forced,eos,0
+2953,Thermodynamics,off,0,,incorrect,pass2,,4096,,limit,0
+2953,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2953,Thermodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2957,Statistical Mechanics,grpo,1,1,correct,pass1,2074,187,natural,eos,0
+2957,Statistical Mechanics,off,1,1,correct,pass1,,912,,eos,0
+2957,Statistical Mechanics,on,1,1,correct,pass1,8192,615,forced,eos,0
+2957,Statistical Mechanics,sft,1,1,correct,pass1,3268,167,natural,eos,0
+2993,Statistical Mechanics,grpo,0,1,correct,pass1,8192,760,forced,eos,0
+2993,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+2993,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+2993,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3006,Statistical Mechanics,grpo,0,1,correct,pass2,3541,273,natural,eos,0
+3006,Statistical Mechanics,off,0,1,correct,pass2,,643,,eos,0
+3006,Statistical Mechanics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3006,Statistical Mechanics,sft,0,1,correct,fullread,5188,268,natural,eos,0
+3007,Thermodynamics,grpo,1,1,correct,fullread,8192,514,forced,eos,0
+3007,Thermodynamics,off,0,0,correct,pass1,,928,,word,0
+3007,Thermodynamics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3007,Thermodynamics,sft,1,1,correct,pass1,8192,418,forced,eos,0
+3008,Statistical Mechanics,grpo,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3008,Statistical Mechanics,off,0,0,correct,pass2,,628,,eos,0
+3008,Statistical Mechanics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+3008,Statistical Mechanics,sft,0,1,correct,pass1,8192,726,forced,eos,0
+3015,Thermodynamics,grpo,1,1,correct,pass1,5944,302,natural,eos,0
+3015,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+3015,Thermodynamics,on,1,1,correct,fullread,8192,1455,forced,eos,0
+3015,Thermodynamics,sft,1,1,correct,pass1,6365,430,natural,eos,0
+3017,Statistical Mechanics,grpo,0,1,correct,pass1,8192,417,forced,eos,0
+3017,Statistical Mechanics,off,1,1,correct,pass1,,868,,eos,0
+3017,Statistical Mechanics,on,1,1,correct,fullread,8192,4096,forced,answer_cap,0
+3017,Statistical Mechanics,sft,1,1,correct,fullread,8192,383,forced,eos,0
+3037,Thermodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3037,Thermodynamics,off,0,0,incorrect,fullread,,4096,,limit,0
+3037,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3037,Thermodynamics,sft,0,0,incorrect,fullread,8192,1001,forced,eos,0
+3039,Statistical Mechanics,grpo,1,0,correct,pass2,5106,286,natural,eos,0
+3039,Statistical Mechanics,off,0,0,incorrect,fullread,,1526,,eos,0
+3039,Statistical Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3039,Statistical Mechanics,sft,1,1,correct,pass1,8192,300,forced,eos,0
+3049,Statistical Mechanics,grpo,0,0,correct,pass1,8192,3638,forced,eos,1
+3049,Statistical Mechanics,off,0,0,incorrect,pass1,,1832,,eos,0
+3049,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3049,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,408,forced,eos,0
+3060,Statistical Mechanics,grpo,1,1,correct,pass1,3251,285,natural,eos,0
+3060,Statistical Mechanics,off,1,1,correct,pass1,,821,,eos,0
+3060,Statistical Mechanics,on,1,1,correct,pass1,8192,874,forced,eos,0
+3060,Statistical Mechanics,sft,1,1,correct,pass1,4401,450,natural,eos,0
+3062,Statistical Mechanics,grpo,0,1,correct,pass1,8192,1866,forced,eos,1
+3062,Statistical Mechanics,off,0,1,correct,pass1,,1370,,eos,0
+3062,Statistical Mechanics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3062,Statistical Mechanics,sft,0,1,correct,pass1,3655,532,natural,eos,0
+3063,Statistical Mechanics,grpo,1,0,incorrect,pass1,7506,242,natural,eos,0
+3063,Statistical Mechanics,off,1,1,incorrect,pass1,,612,,eos,0
+3063,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3063,Statistical Mechanics,sft,1,1,correct,pass1,8192,366,forced,eos,0
+3065,Statistical Mechanics,grpo,1,1,correct,pass1,8192,3493,forced,eos,1
+3065,Statistical Mechanics,off,0,0,incorrect,fullread,,4015,,eos,0
+3065,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3065,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3072,Statistical Mechanics,grpo,1,1,correct,pass1,2207,228,natural,eos,0
+3072,Statistical Mechanics,off,1,1,correct,pass1,,660,,eos,0
+3072,Statistical Mechanics,on,1,1,correct,pass1,8192,590,forced,eos,0
+3072,Statistical Mechanics,sft,1,1,correct,fullread,495,218,natural,eos,0
+3081,Statistical Mechanics,grpo,0,0,incorrect,pass1,8192,256,forced,eos,0
+3081,Statistical Mechanics,off,0,1,correct,pass1,,1689,,eos,0
+3081,Statistical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3081,Statistical Mechanics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3094,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3094,Statistical Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+3094,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3094,Statistical Mechanics,sft,1,1,correct,pass1,3053,588,natural,eos,0
+3103,Statistical Mechanics,grpo,0,1,correct,pass1,8192,373,forced,eos,0
+3103,Statistical Mechanics,off,0,1,correct,pass1,,919,,eos,0
+3103,Statistical Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3103,Statistical Mechanics,sft,0,0,incorrect,fullread,8192,393,forced,eos,0
+3113,Statistical Mechanics,grpo,0,1,correct,pass1,7298,382,natural,eos,0
+3113,Statistical Mechanics,off,0,1,correct,fullread,,1172,,eos,0
+3113,Statistical Mechanics,on,0,1,correct,pass1,8192,1193,forced,eos,0
+3113,Statistical Mechanics,sft,0,1,correct,pass1,8192,631,forced,eos,1
+3126,Statistical Mechanics,grpo,0,1,incorrect,pass2,8192,533,forced,eos,0
+3126,Statistical Mechanics,off,0,0,correct,fullread,,4096,,limit,0
+3126,Statistical Mechanics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3126,Statistical Mechanics,sft,0,1,correct,pass1,8192,632,forced,eos,0
+3143,Statistical Mechanics,grpo,1,1,correct,pass1,8192,637,forced,eos,1
+3143,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3143,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3143,Statistical Mechanics,sft,1,0,incorrect,fullread,8192,314,forced,eos,1
+3152,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3152,Statistical Mechanics,off,0,0,incorrect,pass1,,1777,,eos,0
+3152,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3152,Statistical Mechanics,sft,0,0,correct,fullread,8192,583,forced,eos,0
+3156,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3156,Statistical Mechanics,off,0,1,incorrect,fullread,,4096,,limit,0
+3156,Statistical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3156,Statistical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3183,Statistical Mechanics,grpo,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3183,Statistical Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+3183,Statistical Mechanics,on,0,1,correct,fullread,8192,1318,forced,eos,0
+3183,Statistical Mechanics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3201,Thermodynamics,grpo,1,1,correct,pass1,8192,400,forced,eos,0
+3201,Thermodynamics,off,1,1,correct,pass1,,1728,,eos,0
+3201,Thermodynamics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3201,Thermodynamics,sft,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3229,Thermodynamics,grpo,1,1,correct,pass1,8192,3268,forced,eos,1
+3229,Thermodynamics,off,1,1,correct,pass1,,1476,,eos,0
+3229,Thermodynamics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+3229,Thermodynamics,sft,0,0,incorrect,pass1,8192,767,forced,eos,0
+3230,Statistical Mechanics,grpo,0,1,correct,pass1,8192,652,forced,eos,0
+3230,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3230,Statistical Mechanics,on,1,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+3230,Statistical Mechanics,sft,0,1,correct,pass1,2472,519,natural,eos,0
+3231,Statistical Mechanics,grpo,0,0,incorrect,pass1,8192,772,forced,eos,0
+3231,Statistical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+3231,Statistical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3231,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3251,Statistical Mechanics,grpo,0,0,correct,pass1,4406,499,natural,eos,0
+3251,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3251,Statistical Mechanics,on,0,0,correct,pass1,8192,1355,forced,eos,0
+3251,Statistical Mechanics,sft,0,0,correct,pass1,5800,539,natural,eos,0
+3252,Statistical Mechanics,grpo,0,1,correct,pass1,5489,500,natural,eos,0
+3252,Statistical Mechanics,off,0,0,correct,pass1,,932,,eos,0
+3252,Statistical Mechanics,on,0,1,correct,fullread,8192,1200,forced,eos,0
+3252,Statistical Mechanics,sft,0,1,correct,pass2,8192,851,forced,eos,0
+3256,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3256,Statistical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+3256,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3256,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,770,forced,eos,0
+3259,Thermodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3259,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+3259,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3259,Thermodynamics,sft,0,0,incorrect,pass1,8192,592,forced,eos,0
+3260,Thermodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3260,Thermodynamics,off,0,0,incorrect,pass1,,754,,eos,0
+3260,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3260,Thermodynamics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3263,Thermodynamics,grpo,0,1,correct,pass1,8192,365,forced,eos,0
+3263,Thermodynamics,off,0,0,correct,fullread,,4096,,limit,0
+3263,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3263,Thermodynamics,sft,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+3280,Thermodynamics,grpo,1,1,correct,pass2,5313,301,natural,eos,0
+3280,Thermodynamics,off,1,1,correct,pass2,,578,,eos,0
+3280,Thermodynamics,on,1,1,correct,pass2,8192,4096,forced,answer_cap,0
+3280,Thermodynamics,sft,1,1,correct,pass2,2224,241,natural,eos,0
+3290,Thermodynamics,grpo,0,1,correct,pass1,305,127,natural,eos,0
+3290,Thermodynamics,off,1,1,correct,pass1,,426,,eos,0
+3290,Thermodynamics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3290,Thermodynamics,sft,0,1,correct,fullread,903,98,natural,eos,0
+3312,Thermodynamics,grpo,0,0,incorrect,fullread,8192,194,forced,eos,0
+3312,Thermodynamics,off,0,,unscorable,fullread,,4096,,limit,0
+3312,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3312,Thermodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3313,Statistical Mechanics,grpo,1,1,correct,pass1,6602,364,natural,eos,0
+3313,Statistical Mechanics,off,1,1,correct,fullread,,1218,,eos,0
+3313,Statistical Mechanics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+3313,Statistical Mechanics,sft,1,1,correct,fullread,8192,375,forced,eos,0
+3352,Thermodynamics,grpo,0,0,incorrect,pass1,8192,494,forced,eos,0
+3352,Thermodynamics,off,0,0,incorrect,pass1,,1173,,eos,0
+3352,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3352,Thermodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3368,Thermodynamics,grpo,0,0,incorrect,pass1,8192,678,forced,eos,0
+3368,Thermodynamics,off,0,0,incorrect,fullread,,4096,,limit,0
+3368,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3368,Thermodynamics,sft,0,0,incorrect,pass1,8192,3070,forced,eos,1
+3373,Statistical Mechanics,grpo,0,0,incorrect,pass1,8192,988,forced,eos,0
+3373,Statistical Mechanics,off,0,,incorrect,pass1,,1702,,eos,0
+3373,Statistical Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3373,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,656,forced,eos,1
+3399,Thermodynamics,grpo,1,1,correct,pass1,3473,444,natural,eos,0
+3399,Thermodynamics,off,1,1,correct,pass2,,1443,,eos,0
+3399,Thermodynamics,on,1,1,correct,pass1,8192,1058,forced,eos,0
+3399,Thermodynamics,sft,0,1,correct,pass1,8192,381,forced,eos,0
+3404,Statistical Mechanics,grpo,0,0,incorrect,pass1,6914,449,natural,eos,0
+3404,Statistical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+3404,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3404,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,413,forced,eos,0
+3414,Statistical Mechanics,grpo,0,1,correct,pass1,6838,503,natural,eos,0
+3414,Statistical Mechanics,off,0,1,correct,pass1,,3524,,eos,0
+3414,Statistical Mechanics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+3414,Statistical Mechanics,sft,0,1,correct,fullread,2813,267,natural,eos,0
+3431,Thermodynamics,grpo,0,0,incorrect,pass1,8192,847,forced,eos,0
+3431,Thermodynamics,off,0,0,incorrect,pass1,,4096,,limit,0
+3431,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3431,Thermodynamics,sft,0,0,incorrect,pass1,8192,996,forced,eos,0
+3439,Statistical Mechanics,grpo,0,0,correct,fullread,4563,237,natural,eos,0
+3439,Statistical Mechanics,off,0,1,correct,pass1,,1005,,eos,0
+3439,Statistical Mechanics,on,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+3439,Statistical Mechanics,sft,0,1,correct,pass1,4586,254,natural,eos,0
+3452,Thermodynamics,grpo,0,0,incorrect,pass1,8192,258,forced,eos,0
+3452,Thermodynamics,off,0,0,incorrect,pass1,,1436,,eos,0
+3452,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3452,Thermodynamics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3463,Statistical Mechanics,grpo,0,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+3463,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3463,Statistical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3463,Statistical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3465,Statistical Mechanics,grpo,0,0,incorrect,fullread,8192,425,forced,eos,0
+3465,Statistical Mechanics,off,0,1,correct,pass1,,4096,,limit,0
+3465,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3465,Statistical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3544,Statistical Mechanics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+3544,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3544,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3544,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3570,Statistical Mechanics,grpo,0,1,correct,pass1,8192,243,forced,eos,0
+3570,Statistical Mechanics,off,0,1,correct,pass1,,4096,,limit,0
+3570,Statistical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3570,Statistical Mechanics,sft,0,1,correct,pass1,8192,409,forced,eos,0
+3602,Statistical Mechanics,grpo,1,0,incorrect,fullread,8192,940,forced,eos,0
+3602,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3602,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3602,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,745,forced,eos,0
+3608,Statistical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3608,Statistical Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+3608,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3608,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,538,forced,eos,0
+3613,Statistical Mechanics,grpo,0,0,incorrect,fullread,8192,1762,forced,eos,0
+3613,Statistical Mechanics,off,0,0,incorrect,pass1,,930,,eos,0
+3613,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3613,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3628,Statistical Mechanics,grpo,0,0,incorrect,pass1,6936,191,natural,eos,0
+3628,Statistical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+3628,Statistical Mechanics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+3628,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,175,forced,eos,0
+3630,Statistical Mechanics,grpo,0,0,correct,pass1,4551,264,natural,eos,0
+3630,Statistical Mechanics,off,0,0,incorrect,pass1,,1137,,eos,0
+3630,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3630,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,1347,forced,eos,0
+3640,Thermodynamics,grpo,0,0,correct,fullread,8192,617,forced,eos,0
+3640,Thermodynamics,off,0,0,incorrect,fullread,,1412,,eos,0
+3640,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3640,Thermodynamics,sft,0,0,incorrect,pass1,8192,616,forced,eos,0
+3645,Statistical Mechanics,grpo,0,0,incorrect,pass1,8192,631,forced,eos,0
+3645,Statistical Mechanics,off,0,0,correct,pass2,,1709,,eos,0
+3645,Statistical Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3645,Statistical Mechanics,sft,0,0,correct,pass2,8192,336,forced,eos,0
+3647,Thermodynamics,grpo,0,0,incorrect,pass2,8192,522,forced,eos,0
+3647,Thermodynamics,off,0,0,incorrect,pass1,,2022,,eos,0
+3647,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3647,Thermodynamics,sft,0,0,incorrect,pass2,8192,275,forced,eos,0
+3653,Statistical Mechanics,grpo,0,0,incorrect,fullread,8192,705,forced,eos,0
+3653,Statistical Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+3653,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3653,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,518,forced,eos,0
+3656,Statistical Mechanics,grpo,0,1,correct,pass1,8192,619,forced,eos,0
+3656,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3656,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3656,Statistical Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3665,Statistical Mechanics,grpo,0,1,correct,fullread,6097,573,natural,eos,0
+3665,Statistical Mechanics,off,0,1,correct,fullread,,1153,,eos,0
+3665,Statistical Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3665,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,386,forced,eos,0
+3668,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3668,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3668,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3668,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3671,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3671,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3671,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3671,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3704,Thermodynamics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3704,Thermodynamics,off,0,0,correct,pass2,,4096,,limit,0
+3704,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3704,Thermodynamics,sft,0,0,incorrect,pass1,8192,983,forced,eos,0
+3712,Thermodynamics,grpo,0,0,incorrect,fullread,8192,1190,forced,eos,0
+3712,Thermodynamics,off,0,0,incorrect,pass2,,4096,,limit,0
+3712,Thermodynamics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3712,Thermodynamics,sft,0,0,incorrect,pass1,8192,764,forced,eos,0
+3713,Statistical Mechanics,grpo,0,1,correct,pass1,2077,389,natural,eos,0
+3713,Statistical Mechanics,off,0,1,correct,pass1,,1033,,eos,0
+3713,Statistical Mechanics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+3713,Statistical Mechanics,sft,0,1,correct,pass1,6936,303,natural,eos,0
+3720,Thermodynamics,grpo,0,0,incorrect,fullread,8192,2174,forced,eos,0
+3720,Thermodynamics,off,0,0,incorrect,fullread,,4096,,limit,0
+3720,Thermodynamics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3720,Thermodynamics,sft,0,0,incorrect,pass1,8192,563,forced,eos,0
+3726,Thermodynamics,grpo,0,1,correct,pass1,3252,159,natural,eos,0
+3726,Thermodynamics,off,0,1,correct,pass1,,475,,eos,0
+3726,Thermodynamics,on,0,1,correct,pass1,8192,643,forced,eos,0
+3726,Thermodynamics,sft,0,1,correct,pass1,1035,155,natural,eos,0
+3745,Statistical Mechanics,grpo,0,1,correct,fullread,7937,366,natural,eos,0
+3745,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3745,Statistical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3745,Statistical Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3754,Statistical Mechanics,grpo,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3754,Statistical Mechanics,off,0,0,incorrect,fullread,,1693,,eos,0
+3754,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3754,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,483,forced,eos,0
+3755,Statistical Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3755,Statistical Mechanics,off,0,0,incorrect,pass1,,1506,,eos,0
+3755,Statistical Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3755,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,1321,forced,eos,0
+3783,Statistical Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3783,Statistical Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+3783,Statistical Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3783,Statistical Mechanics,sft,0,0,incorrect,pass1,8192,1530,forced,eos,0
+3798,Semiconductor Physics,grpo,1,1,correct,pass1,5244,316,natural,eos,0
+3798,Semiconductor Physics,off,1,1,incorrect,pass1,,794,,eos,0
+3798,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3798,Semiconductor Physics,sft,0,0,incorrect,pass1,8192,553,forced,eos,0
+3804,Solid-State Physics,grpo,1,1,correct,pass1,2805,337,natural,eos,0
+3804,Solid-State Physics,off,0,1,correct,fullread,,1188,,eos,0
+3804,Solid-State Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3804,Solid-State Physics,sft,1,1,correct,pass1,8192,423,forced,eos,0
+3805,Semiconductor Physics,grpo,0,1,correct,fullread,776,305,natural,eos,0
+3805,Semiconductor Physics,off,0,1,correct,pass1,,4096,,limit,0
+3805,Semiconductor Physics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3805,Semiconductor Physics,sft,0,0,correct,fullread,2642,290,natural,eos,0
+3826,Solid-State Physics,grpo,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+3826,Solid-State Physics,off,0,1,correct,pass1,,1897,,eos,0
+3826,Solid-State Physics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+3826,Solid-State Physics,sft,0,1,correct,fullread,7137,449,natural,eos,0
+3828,Semiconductor Physics,grpo,1,1,correct,pass1,410,174,natural,eos,0
+3828,Semiconductor Physics,off,1,1,correct,pass1,,282,,eos,0
+3828,Semiconductor Physics,on,1,1,correct,fullread,7904,416,natural,eos,0
+3828,Semiconductor Physics,sft,1,1,correct,pass1,594,161,natural,eos,0
+3840,Solid-State Physics,grpo,0,0,incorrect,pass1,8192,1165,forced,eos,0
+3840,Solid-State Physics,off,0,1,correct,pass1,,1407,,eos,0
+3840,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3840,Solid-State Physics,sft,0,0,incorrect,fullread,8192,709,forced,eos,0
+3847,Solid-State Physics,grpo,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3847,Solid-State Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+3847,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3847,Solid-State Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3853,Solid-State Physics,grpo,1,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+3853,Solid-State Physics,off,1,1,incorrect,pass1,,1635,,eos,0
+3853,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3853,Solid-State Physics,sft,1,1,incorrect,pass2,8192,254,forced,eos,0
+3863,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3863,Solid-State Physics,off,0,0,incorrect,pass1,,4096,,limit,0
+3863,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3863,Solid-State Physics,sft,1,1,correct,fullread,8192,4096,forced,answer_cap,0
+3865,Semiconductor Physics,grpo,1,1,correct,pass1,918,220,natural,eos,0
+3865,Semiconductor Physics,off,0,1,correct,pass1,,652,,eos,0
+3865,Semiconductor Physics,on,1,1,correct,pass1,8192,622,forced,eos,0
+3865,Semiconductor Physics,sft,1,1,correct,pass1,498,124,natural,eos,0
+3867,Semiconductor Physics,grpo,1,1,correct,fullread,114,84,natural,eos,0
+3867,Semiconductor Physics,off,0,0,incorrect,pass1,,512,,eos,0
+3867,Semiconductor Physics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+3867,Semiconductor Physics,sft,1,1,correct,pass1,649,277,natural,eos,0
+3868,Semiconductor Physics,grpo,1,0,correct,pass2,8192,835,forced,eos,0
+3868,Semiconductor Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+3868,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3868,Semiconductor Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3871,Solid-State Physics,grpo,1,1,correct,fullread,2518,570,natural,eos,0
+3871,Solid-State Physics,off,0,1,correct,pass1,,1994,,eos,0
+3871,Solid-State Physics,on,1,1,correct,pass1,8192,1612,forced,eos,0
+3871,Solid-State Physics,sft,0,1,correct,pass1,2252,442,natural,eos,0
+3875,Semiconductor Physics,grpo,0,1,correct,pass1,646,243,natural,eos,0
+3875,Semiconductor Physics,off,0,1,correct,pass1,,395,,eos,0
+3875,Semiconductor Physics,on,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+3875,Semiconductor Physics,sft,0,0,correct,pass1,3628,222,natural,eos,0
+3898,Solid-State Physics,grpo,0,0,incorrect,pass1,8192,923,forced,eos,0
+3898,Solid-State Physics,off,0,,incorrect,pass2,,4096,,limit,0
+3898,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3898,Solid-State Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3909,Semiconductor Physics,grpo,0,1,correct,pass1,2934,306,natural,eos,0
+3909,Semiconductor Physics,off,1,1,correct,pass1,,873,,eos,0
+3909,Semiconductor Physics,on,0,1,correct,pass1,6509,1002,natural,eos,0
+3909,Semiconductor Physics,sft,0,1,correct,pass1,2894,286,natural,eos,0
+3938,Semiconductor Physics,grpo,1,1,correct,pass1,8192,2040,forced,eos,1
+3938,Semiconductor Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+3938,Semiconductor Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3938,Semiconductor Physics,sft,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3948,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3948,Solid-State Physics,off,1,1,incorrect,pass1,,1595,,eos,0
+3948,Solid-State Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3948,Solid-State Physics,sft,1,1,correct,pass1,8192,3232,forced,eos,1
+3957,Semiconductor Physics,grpo,0,1,correct,pass1,8192,1133,forced,eos,0
+3957,Semiconductor Physics,off,0,1,correct,pass2,,1677,,eos,0
+3957,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3957,Semiconductor Physics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+3959,Semiconductor Physics,grpo,1,1,correct,fullread,8192,545,forced,eos,0
+3959,Semiconductor Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+3959,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3959,Semiconductor Physics,sft,1,1,correct,pass1,8192,653,forced,eos,1
+3967,Semiconductor Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3967,Semiconductor Physics,off,1,1,incorrect,pass2,,1322,,eos,0
+3967,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3967,Semiconductor Physics,sft,0,0,incorrect,fullread,8192,33,forced,eos,0
+3975,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3975,Solid-State Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+3975,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3975,Solid-State Physics,sft,0,0,incorrect,pass1,8192,502,forced,eos,0
+3977,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3977,Solid-State Physics,off,0,0,incorrect,pass1,,2192,,eos,0
+3977,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3977,Solid-State Physics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3987,Semiconductor Physics,grpo,1,1,correct,pass1,343,161,natural,eos,0
+3987,Semiconductor Physics,off,0,1,correct,pass1,,469,,eos,0
+3987,Semiconductor Physics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+3987,Semiconductor Physics,sft,1,1,correct,pass1,1029,316,natural,eos,0
+3991,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3991,Solid-State Physics,off,0,1,correct,pass1,,806,,eos,0
+3991,Solid-State Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+3991,Solid-State Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3994,Solid-State Physics,grpo,0,0,incorrect,pass1,8192,304,forced,eos,0
+3994,Solid-State Physics,off,0,0,incorrect,pass1,,1588,,eos,0
+3994,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+3994,Solid-State Physics,sft,0,0,incorrect,pass1,2971,349,natural,eos,0
+4013,Semiconductor Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4013,Semiconductor Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+4013,Semiconductor Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4013,Semiconductor Physics,sft,0,0,incorrect,pass2,8192,850,forced,eos,0
+4035,Semiconductor Physics,grpo,0,0,incorrect,pass1,8192,197,forced,eos,0
+4035,Semiconductor Physics,off,0,0,incorrect,pass1,,245,,eos,0
+4035,Semiconductor Physics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+4035,Semiconductor Physics,sft,0,0,unscorable,pass2,8192,803,forced,eos,0
+4071,Semiconductor Physics,grpo,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+4071,Semiconductor Physics,off,0,0,incorrect,pass2,,1694,,eos,0
+4071,Semiconductor Physics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4071,Semiconductor Physics,sft,1,1,correct,pass1,5880,536,natural,eos,0
+4074,Semiconductor Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4074,Semiconductor Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+4074,Semiconductor Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4074,Semiconductor Physics,sft,0,1,incorrect,pass1,8192,1011,forced,eos,0
+4129,Solid-State Physics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4129,Solid-State Physics,off,0,0,incorrect,fullread,,4096,,limit,0
+4129,Solid-State Physics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4129,Solid-State Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4135,Solid-State Physics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4135,Solid-State Physics,off,0,0,incorrect,pass2,,4096,,limit,0
+4135,Solid-State Physics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4135,Solid-State Physics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4147,Quantum Mechanics,grpo,1,1,correct,fullread,376,291,natural,eos,0
+4147,Quantum Mechanics,off,1,1,correct,fullread,,750,,eos,0
+4147,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4147,Quantum Mechanics,sft,1,1,correct,pass1,1294,316,natural,eos,0
+4155,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4155,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4155,Quantum Mechanics,on,0,1,incorrect,fullread,8192,4096,forced,answer_cap,0
+4155,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,462,forced,eos,0
+4165,Quantum Mechanics,grpo,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+4165,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4165,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4165,Quantum Mechanics,sft,0,1,correct,pass1,8192,1687,forced,eos,1
+4186,Quantum Mechanics,grpo,1,1,correct,pass1,5591,393,natural,eos,0
+4186,Quantum Mechanics,off,0,0,incorrect,pass1,,1620,,eos,0
+4186,Quantum Mechanics,on,1,1,correct,pass1,8192,1216,forced,eos,0
+4186,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4190,Quantum Mechanics,grpo,1,1,correct,pass1,2522,341,natural,eos,0
+4190,Quantum Mechanics,off,0,1,correct,fullread,,3605,,eos,0
+4190,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4190,Quantum Mechanics,sft,0,1,correct,pass1,5162,385,natural,eos,0
+4192,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,466,forced,eos,0
+4192,Quantum Mechanics,off,1,1,correct,fullread,,1157,,eos,0
+4192,Quantum Mechanics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+4192,Quantum Mechanics,sft,1,1,correct,pass1,8192,365,forced,eos,0
+4194,Quantum Mechanics,grpo,1,1,correct,pass1,8192,1131,forced,eos,1
+4194,Quantum Mechanics,off,1,1,correct,pass2,,2073,,eos,0
+4194,Quantum Mechanics,on,1,1,correct,pass1,8192,4096,forced,answer_cap,0
+4194,Quantum Mechanics,sft,1,1,correct,pass1,5191,323,natural,eos,0
+4201,Quantum Mechanics,grpo,1,1,correct,pass1,1954,311,natural,eos,0
+4201,Quantum Mechanics,off,1,1,correct,pass1,,913,,eos,0
+4201,Quantum Mechanics,on,1,1,correct,fullread,8192,4096,forced,answer_cap,1
+4201,Quantum Mechanics,sft,1,1,correct,pass1,1705,252,natural,eos,0
+4206,Quantum Mechanics,grpo,0,1,correct,pass1,8192,366,forced,eos,0
+4206,Quantum Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+4206,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4206,Quantum Mechanics,sft,0,1,correct,pass1,5779,360,natural,eos,0
+4212,Quantum Mechanics,grpo,0,1,correct,pass1,8192,404,forced,eos,0
+4212,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4212,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4212,Quantum Mechanics,sft,1,1,correct,pass1,8192,520,forced,eos,0
+4213,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,643,forced,eos,0
+4213,Quantum Mechanics,off,0,0,incorrect,fullread,,2009,,eos,0
+4213,Quantum Mechanics,on,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+4213,Quantum Mechanics,sft,0,1,correct,fullread,3136,396,natural,eos,0
+4239,Quantum Mechanics,grpo,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+4239,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4239,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4239,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4258,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4258,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4258,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4258,Quantum Mechanics,sft,1,1,correct,pass1,8192,177,forced,eos,0
+4301,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4301,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4301,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4301,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4305,Quantum Mechanics,grpo,1,1,correct,pass1,5277,333,natural,eos,0
+4305,Quantum Mechanics,off,0,1,correct,pass1,,1165,,eos,0
+4305,Quantum Mechanics,on,1,1,correct,pass1,8192,890,forced,eos,0
+4305,Quantum Mechanics,sft,0,1,correct,pass1,1288,305,natural,eos,0
+4311,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,698,forced,eos,0
+4311,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4311,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4311,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4325,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4325,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4325,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4325,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,202,forced,eos,0
+4331,Quantum Mechanics,grpo,0,0,correct,pass2,8192,958,forced,eos,0
+4331,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4331,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4331,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4340,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,695,forced,eos,0
+4340,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4340,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4340,Quantum Mechanics,sft,0,0,correct,fullread,8192,900,forced,eos,0
+4341,Quantum Mechanics,grpo,1,1,correct,fullread,1222,351,natural,eos,0
+4341,Quantum Mechanics,off,1,1,correct,pass1,,648,,eos,0
+4341,Quantum Mechanics,on,1,1,correct,pass1,8192,1060,forced,eos,0
+4341,Quantum Mechanics,sft,1,1,correct,fullread,5179,350,natural,eos,0
+4365,Quantum Mechanics,grpo,0,1,correct,pass1,8192,497,forced,eos,0
+4365,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4365,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4365,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,535,forced,eos,0
+4371,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4371,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4371,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4371,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,1095,forced,eos,0
+4377,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,446,forced,eos,0
+4377,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4377,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4377,Quantum Mechanics,sft,0,1,incorrect,pass1,8192,680,forced,eos,1
+4382,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,3531,forced,eos,1
+4382,Quantum Mechanics,off,0,0,incorrect,pass1,,1510,,eos,0
+4382,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4382,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4402,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4402,Quantum Mechanics,off,0,0,incorrect,pass1,,2265,,eos,0
+4402,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4402,Quantum Mechanics,sft,0,1,incorrect,fullread,8192,308,forced,eos,0
+4415,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,10,forced,eos,0
+4415,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4415,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4415,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,22,forced,eos,0
+4429,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+4429,Quantum Mechanics,off,0,0,incorrect,pass1,,1792,,eos,0
+4429,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4429,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,853,forced,eos,0
+4449,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4449,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4449,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4449,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,2056,forced,eos,0
+4452,Quantum Mechanics,grpo,1,1,correct,pass1,4550,301,natural,eos,0
+4452,Quantum Mechanics,off,1,1,correct,pass1,,694,,eos,0
+4452,Quantum Mechanics,on,1,1,correct,pass1,8192,805,forced,eos,0
+4452,Quantum Mechanics,sft,1,1,correct,pass1,936,343,natural,eos,0
+4453,Quantum Mechanics,grpo,0,0,unscorable,pass2,8192,759,forced,eos,0
+4453,Quantum Mechanics,off,0,0,unscorable,pass2,,4096,,limit,0
+4453,Quantum Mechanics,on,0,0,unscorable,fullread,8192,4096,forced,answer_cap,0
+4453,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,477,forced,eos,0
+4460,Quantum Mechanics,grpo,1,1,correct,pass1,8192,1672,forced,eos,0
+4460,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4460,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4460,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4479,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4479,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4479,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4479,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4502,Quantum Mechanics,grpo,1,1,correct,pass1,8192,330,forced,eos,0
+4502,Quantum Mechanics,off,0,,correct,pass1,,3829,,eos,0
+4502,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4502,Quantum Mechanics,sft,1,1,correct,pass1,8192,600,forced,eos,0
+4507,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4507,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4507,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4507,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4516,Quantum Mechanics,grpo,1,1,correct,pass1,8192,508,forced,eos,0
+4516,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4516,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4516,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4517,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,416,forced,eos,0
+4517,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4517,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4517,Quantum Mechanics,sft,0,1,correct,pass1,8192,2373,forced,eos,1
+4518,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,547,forced,eos,0
+4518,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4518,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4518,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,534,forced,eos,0
+4545,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4545,Quantum Mechanics,off,1,1,correct,pass1,,1468,,eos,0
+4545,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4545,Quantum Mechanics,sft,0,0,correct,pass1,8192,1133,forced,eos,0
+4547,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4547,Quantum Mechanics,off,0,0,incorrect,pass2,,912,,eos,0
+4547,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4547,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4550,Quantum Mechanics,grpo,1,1,correct,pass1,1495,198,natural,eos,0
+4550,Quantum Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+4550,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4550,Quantum Mechanics,sft,1,1,correct,fullread,8192,295,forced,eos,0
+4553,Quantum Mechanics,grpo,0,1,correct,pass1,5186,585,natural,eos,0
+4553,Quantum Mechanics,off,0,0,correct,pass1,,3074,,eos,0
+4553,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4553,Quantum Mechanics,sft,0,1,incorrect,pass2,1379,535,natural,eos,0
+4562,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,457,forced,eos,0
+4562,Quantum Mechanics,off,1,1,correct,pass1,,4096,,limit,0
+4562,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4562,Quantum Mechanics,sft,0,1,correct,fullread,8192,593,forced,eos,0
+4580,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4580,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4580,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4580,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4582,Quantum Mechanics,grpo,0,0,incorrect,pass1,6014,429,natural,eos,0
+4582,Quantum Mechanics,off,0,0,incorrect,pass1,,1283,,eos,0
+4582,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4582,Quantum Mechanics,sft,1,1,correct,pass1,8192,520,forced,eos,1
+4592,Quantum Mechanics,grpo,0,1,correct,fullread,8192,2130,forced,eos,1
+4592,Quantum Mechanics,off,0,0,incorrect,pass1,,1048,,eos,0
+4592,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4592,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,841,forced,eos,0
+4595,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4595,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4595,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4595,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4600,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4600,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4600,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4600,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4,forced,eos,0
+4644,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4644,Quantum Mechanics,off,0,0,correct,pass2,,4096,,limit,0
+4644,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,1
+4644,Quantum Mechanics,sft,0,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+4655,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,953,forced,eos,0
+4655,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4655,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4655,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4701,Quantum Mechanics,grpo,0,1,correct,fullread,8192,340,forced,eos,0
+4701,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4701,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4701,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4715,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,714,forced,eos,0
+4715,Quantum Mechanics,off,0,0,incorrect,fullread,,2298,,eos,0
+4715,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4715,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,960,forced,eos,0
+4721,Quantum Mechanics,grpo,1,1,correct,fullread,8192,568,forced,eos,0
+4721,Quantum Mechanics,off,1,1,correct,pass1,,1585,,eos,0
+4721,Quantum Mechanics,on,0,1,correct,pass2,8192,4096,forced,answer_cap,0
+4721,Quantum Mechanics,sft,0,1,correct,fullread,8192,466,forced,eos,0
+4734,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,1522,forced,eos,1
+4734,Quantum Mechanics,off,0,1,incorrect,pass1,,1174,,eos,0
+4734,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4734,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,531,forced,eos,0
+4740,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,1540,forced,eos,0
+4740,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4740,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4740,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4747,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4747,Quantum Mechanics,off,0,,incorrect,pass1,,2673,,eos,0
+4747,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4747,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,894,forced,eos,0
+4756,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,739,forced,eos,0
+4756,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4756,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4756,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4773,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4773,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4773,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4773,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,765,forced,eos,0
+4792,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,1032,forced,eos,0
+4792,Quantum Mechanics,off,1,1,incorrect,fullread,,1792,,eos,0
+4792,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4792,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,1194,forced,eos,0
+4817,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4817,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4817,Quantum Mechanics,on,0,0,correct,fullread,8192,4096,forced,answer_cap,0
+4817,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4819,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,735,forced,eos,0
+4819,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4819,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4819,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,1068,forced,eos,0
+4826,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,599,forced,eos,0
+4826,Quantum Mechanics,off,0,0,incorrect,fullread,,3408,,eos,0
+4826,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4826,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,1646,forced,eos,0
+4831,Quantum Mechanics,grpo,0,1,correct,pass1,8192,1590,forced,eos,1
+4831,Quantum Mechanics,off,0,1,correct,pass1,,1323,,eos,0
+4831,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4831,Quantum Mechanics,sft,0,0,correct,pass1,8192,538,forced,eos,0
+4834,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,564,forced,eos,0
+4834,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4834,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4834,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,1273,forced,eos,0
+4848,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4848,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4848,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4848,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4856,Quantum Mechanics,grpo,1,1,incorrect,fullread,5203,252,natural,eos,0
+4856,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4856,Quantum Mechanics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+4856,Quantum Mechanics,sft,1,1,incorrect,fullread,4352,191,natural,eos,0
+4867,Quantum Mechanics,grpo,0,1,correct,fullread,8192,774,forced,eos,0
+4867,Quantum Mechanics,off,0,0,incorrect,fullread,,687,,eos,0
+4867,Quantum Mechanics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4867,Quantum Mechanics,sft,0,0,correct,pass2,8192,1203,forced,eos,1
+4870,Quantum Mechanics,grpo,1,0,incorrect,pass1,8192,32,forced,eos,0
+4870,Quantum Mechanics,off,1,1,incorrect,fullread,,1400,,eos,0
+4870,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4870,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4876,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4876,Quantum Mechanics,off,0,0,incorrect,pass1,,2349,,eos,0
+4876,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4876,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,1033,forced,eos,0
+4880,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4880,Quantum Mechanics,off,0,0,incorrect,pass1,,3326,,eos,0
+4880,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4880,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,1105,forced,eos,0
+4896,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,2574,forced,eos,0
+4896,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4896,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4896,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4911,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4911,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+4911,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4911,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,1680,forced,eos,0
+4917,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4917,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+4917,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4917,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4923,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+4923,Quantum Mechanics,off,0,0,incorrect,pass1,,1785,,eos,0
+4923,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4923,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,14,forced,eos,0
+4940,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,1379,forced,eos,0
+4940,Quantum Mechanics,off,0,0,incorrect,pass1,,4096,,limit,0
+4940,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4940,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,1435,forced,eos,0
+4960,Quantum Mechanics,grpo,0,1,correct,pass1,8192,4096,forced,answer_cap,0
+4960,Quantum Mechanics,off,0,1,correct,pass1,,1376,,eos,0
+4960,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+4960,Quantum Mechanics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+4965,Quantum Mechanics,grpo,0,1,correct,pass2,8192,1419,forced,eos,1
+4965,Quantum Mechanics,off,0,0,correct,pass2,,591,,eos,0
+4965,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+4965,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5008,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,514,forced,eos,0
+5008,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+5008,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5008,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5014,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,403,forced,eos,0
+5014,Quantum Mechanics,off,0,0,incorrect,pass1,,729,,eos,0
+5014,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5014,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,666,forced,eos,0
+5015,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,882,forced,eos,0
+5015,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+5015,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5015,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5042,Quantum Mechanics,grpo,0,1,correct,pass1,3924,257,natural,eos,0
+5042,Quantum Mechanics,off,0,1,correct,pass1,,509,,eos,0
+5042,Quantum Mechanics,on,0,1,correct,pass1,8192,458,forced,eos,0
+5042,Quantum Mechanics,sft,1,1,correct,fullread,5806,279,natural,eos,0
+5062,Quantum Mechanics,grpo,1,1,correct,pass2,8192,597,forced,eos,0
+5062,Quantum Mechanics,off,1,1,correct,pass2,,2636,,eos,0
+5062,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5062,Quantum Mechanics,sft,1,1,correct,pass1,8192,2550,forced,eos,1
+5082,Wave Optics,grpo,1,0,incorrect,pass1,8192,1879,forced,eos,1
+5082,Wave Optics,off,0,,incorrect,fullread,,787,,eos,0
+5082,Wave Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5082,Wave Optics,sft,1,0,incorrect,fullread,8192,460,forced,eos,0
+5084,Wave Optics,grpo,1,1,correct,pass1,2598,250,natural,eos,0
+5084,Wave Optics,off,1,1,correct,pass1,,756,,eos,0
+5084,Wave Optics,on,0,0,correct,pass1,8192,4096,forced,answer_cap,0
+5084,Wave Optics,sft,1,1,correct,pass1,1298,175,natural,eos,0
+5088,Wave Optics,grpo,1,1,correct,pass1,1678,310,natural,eos,0
+5088,Wave Optics,off,1,1,correct,pass1,,361,,eos,0
+5088,Wave Optics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+5088,Wave Optics,sft,1,1,correct,pass1,1625,277,natural,eos,0
+5095,Quantum Mechanics,grpo,1,1,correct,pass1,1235,299,natural,eos,0
+5095,Quantum Mechanics,off,1,1,correct,pass1,,906,,eos,0
+5095,Quantum Mechanics,on,1,1,correct,pass1,8192,546,forced,eos,0
+5095,Quantum Mechanics,sft,1,1,correct,pass1,1079,249,natural,eos,0
+5101,Wave Optics,grpo,0,0,incorrect,fullread,8192,614,forced,eos,1
+5101,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5101,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5101,Wave Optics,sft,0,0,incorrect,pass1,8192,963,forced,eos,0
+5106,Wave Optics,grpo,0,1,correct,pass1,7868,400,natural,eos,0
+5106,Wave Optics,off,0,1,correct,pass1,,1548,,eos,0
+5106,Wave Optics,on,0,1,correct,pass1,8192,1509,forced,eos,0
+5106,Wave Optics,sft,0,1,correct,pass1,1822,455,natural,eos,0
+5113,Wave Optics,grpo,0,1,correct,pass1,5926,395,natural,eos,0
+5113,Wave Optics,off,0,1,correct,pass1,,1163,,eos,0
+5113,Wave Optics,on,0,1,correct,fullread,8192,878,forced,eos,0
+5113,Wave Optics,sft,0,0,incorrect,pass2,8192,695,forced,eos,0
+5119,Geometrical Optics,grpo,1,1,correct,pass1,1886,202,natural,eos,0
+5119,Geometrical Optics,off,1,1,correct,pass1,,379,,eos,0
+5119,Geometrical Optics,on,1,1,correct,pass2,8192,4096,forced,answer_cap,0
+5119,Geometrical Optics,sft,0,1,correct,fullread,303,188,natural,eos,0
+5120,Wave Optics,grpo,1,1,correct,pass1,8192,457,forced,eos,0
+5120,Wave Optics,off,1,1,incorrect,fullread,,4096,,limit,0
+5120,Wave Optics,on,1,1,correct,pass1,8192,1677,forced,eos,0
+5120,Wave Optics,sft,1,1,incorrect,fullread,6535,158,natural,eos,0
+5123,Wave Optics,grpo,0,0,incorrect,fullread,7476,373,natural,eos,0
+5123,Wave Optics,off,0,0,incorrect,pass1,,4096,,limit,0
+5123,Wave Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5123,Wave Optics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5133,Quantum Mechanics,grpo,1,1,correct,pass1,6306,365,natural,eos,0
+5133,Quantum Mechanics,off,1,1,correct,pass1,,640,,eos,0
+5133,Quantum Mechanics,on,1,1,correct,pass1,8192,470,forced,eos,0
+5133,Quantum Mechanics,sft,0,1,correct,pass1,8192,441,forced,eos,0
+5173,Geometrical Optics,grpo,0,0,incorrect,pass1,8192,482,forced,eos,0
+5173,Geometrical Optics,off,0,0,incorrect,fullread,,4096,,limit,0
+5173,Geometrical Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5173,Geometrical Optics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5174,Wave Optics,grpo,0,0,incorrect,fullread,8192,636,forced,eos,0
+5174,Wave Optics,off,0,0,correct,fullread,,4096,,limit,0
+5174,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5174,Wave Optics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5175,Wave Optics,grpo,0,0,incorrect,pass2,3160,362,natural,eos,0
+5175,Wave Optics,off,0,0,incorrect,pass1,,1124,,eos,0
+5175,Wave Optics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+5175,Wave Optics,sft,0,1,correct,fullread,2820,350,natural,eos,0
+5177,Quantum Mechanics,grpo,1,1,correct,pass1,8192,102,forced,eos,0
+5177,Quantum Mechanics,off,0,0,incorrect,pass1,,1684,,eos,0
+5177,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5177,Quantum Mechanics,sft,1,1,correct,fullread,7412,197,natural,eos,0
+5181,Wave Optics,grpo,0,0,incorrect,pass1,7212,482,natural,eos,0
+5181,Wave Optics,off,0,0,incorrect,fullread,,4096,,limit,0
+5181,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,1
+5181,Wave Optics,sft,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+5194,Wave Optics,grpo,1,1,correct,fullread,1530,294,natural,eos,0
+5194,Wave Optics,off,1,1,correct,fullread,,4096,,limit,0
+5194,Wave Optics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+5194,Wave Optics,sft,1,1,correct,fullread,959,418,natural,eos,0
+5204,Wave Optics,grpo,0,1,incorrect,pass2,8192,4096,forced,answer_cap,0
+5204,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5204,Wave Optics,on,0,0,correct,pass2,8192,4096,forced,answer_cap,0
+5204,Wave Optics,sft,1,1,correct,pass1,8192,719,forced,eos,0
+5220,Quantum Mechanics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5220,Quantum Mechanics,off,0,0,incorrect,fullread,,4096,,limit,0
+5220,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5220,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5247,Quantum Mechanics,grpo,0,1,correct,fullread,8192,1847,forced,eos,1
+5247,Quantum Mechanics,off,0,0,incorrect,pass1,,1514,,eos,0
+5247,Quantum Mechanics,on,1,1,correct,pass2,8192,4096,forced,answer_cap,0
+5247,Quantum Mechanics,sft,1,1,correct,pass1,8192,490,forced,eos,0
+5258,Wave Optics,grpo,1,1,correct,pass1,2806,270,natural,eos,0
+5258,Wave Optics,off,0,0,incorrect,pass1,,821,,eos,0
+5258,Wave Optics,on,0,1,correct,fullread,8192,4096,forced,answer_cap,0
+5258,Wave Optics,sft,1,1,correct,pass1,5066,367,natural,eos,0
+5263,Geometrical Optics,grpo,0,0,incorrect,pass1,8192,1011,forced,eos,0
+5263,Geometrical Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5263,Geometrical Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5263,Geometrical Optics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5284,Wave Optics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5284,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5284,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5284,Wave Optics,sft,0,0,incorrect,pass1,8192,843,forced,eos,0
+5327,Geometrical Optics,grpo,0,0,incorrect,pass1,8192,342,forced,eos,0
+5327,Geometrical Optics,off,0,0,incorrect,pass1,,727,,eos,0
+5327,Geometrical Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5327,Geometrical Optics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5334,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5334,Quantum Mechanics,off,0,,incorrect,pass2,,4096,,limit,0
+5334,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5334,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5343,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,763,forced,eos,1
+5343,Quantum Mechanics,off,0,0,incorrect,pass2,,680,,eos,0
+5343,Quantum Mechanics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5343,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,641,forced,eos,0
+5346,Wave Optics,grpo,0,1,correct,pass1,7435,333,natural,eos,0
+5346,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5346,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5346,Wave Optics,sft,0,1,correct,pass1,8192,215,forced,eos,0
+5354,Wave Optics,grpo,0,0,incorrect,fullread,7375,374,natural,eos,0
+5354,Wave Optics,off,0,0,incorrect,pass1,,741,,eos,0
+5354,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5354,Wave Optics,sft,0,0,incorrect,pass1,5693,394,natural,eos,0
+5356,Wave Optics,grpo,0,1,correct,fullread,6405,290,natural,eos,0
+5356,Wave Optics,off,0,0,incorrect,pass1,,4096,,limit,0
+5356,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5356,Wave Optics,sft,0,1,correct,pass1,8192,386,forced,eos,0
+5362,Wave Optics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5362,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5362,Wave Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5362,Wave Optics,sft,0,0,incorrect,pass1,8192,379,forced,eos,0
+5365,Quantum Mechanics,grpo,0,0,incorrect,pass1,8192,1100,forced,eos,0
+5365,Quantum Mechanics,off,0,1,correct,pass2,,4096,,limit,0
+5365,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5365,Quantum Mechanics,sft,0,0,incorrect,pass1,8192,1426,forced,eos,0
+5368,Wave Optics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5368,Wave Optics,off,0,0,incorrect,pass1,,516,,eos,0
+5368,Wave Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5368,Wave Optics,sft,0,0,incorrect,pass1,8192,3738,forced,eos,1
+5370,Wave Optics,grpo,0,0,incorrect,pass1,8192,4096,forced,answer_cap,0
+5370,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5370,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5370,Wave Optics,sft,0,0,incorrect,fullread,8192,759,forced,eos,0
+5372,Wave Optics,grpo,0,0,incorrect,pass1,8192,609,forced,eos,0
+5372,Wave Optics,off,0,,incorrect,pass1,,3274,,eos,0
+5372,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5372,Wave Optics,sft,0,0,incorrect,pass1,8192,422,forced,eos,0
+5385,Wave Optics,grpo,1,1,correct,pass1,8192,367,forced,eos,0
+5385,Wave Optics,off,0,0,incorrect,pass1,,631,,eos,0
+5385,Wave Optics,on,1,1,correct,pass2,8192,4096,forced,answer_cap,0
+5385,Wave Optics,sft,1,1,correct,fullread,8192,387,forced,eos,0
+5395,Quantum Mechanics,grpo,0,0,incorrect,pass1,1013,224,natural,eos,0
+5395,Quantum Mechanics,off,1,1,incorrect,fullread,,1077,,eos,0
+5395,Quantum Mechanics,on,0,0,incorrect,pass1,8192,1217,forced,eos,0
+5395,Quantum Mechanics,sft,0,0,incorrect,pass1,3516,201,natural,eos,0
+5429,Wave Optics,grpo,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5429,Wave Optics,off,0,0,unscorable,pass2,,4096,,limit,0
+5429,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5429,Wave Optics,sft,0,0,incorrect,pass1,8192,3820,forced,eos,1
+5434,Geometrical Optics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5434,Geometrical Optics,off,0,0,incorrect,fullread,,4096,,limit,0
+5434,Geometrical Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5434,Geometrical Optics,sft,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5435,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5435,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+5435,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5435,Quantum Mechanics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5475,Wave Optics,grpo,0,0,incorrect,pass1,8192,689,forced,eos,0
+5475,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5475,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5475,Wave Optics,sft,0,0,incorrect,pass1,8192,608,forced,eos,0
+5478,Wave Optics,grpo,0,0,incorrect,pass1,8192,942,forced,eos,0
+5478,Wave Optics,off,0,0,incorrect,pass1,,4096,,limit,0
+5478,Wave Optics,on,0,0,incorrect,fullread,8192,4096,forced,answer_cap,0
+5478,Wave Optics,sft,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5480,Quantum Mechanics,grpo,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5480,Quantum Mechanics,off,0,0,incorrect,pass2,,4096,,limit,0
+5480,Quantum Mechanics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5480,Quantum Mechanics,sft,0,0,incorrect,fullread,8192,91,forced,eos,0
+5500,Wave Optics,grpo,0,0,incorrect,pass2,8192,935,forced,eos,0
+5500,Wave Optics,off,0,0,incorrect,pass2,,4096,,limit,0
+5500,Wave Optics,on,0,0,incorrect,pass2,8192,4096,forced,answer_cap,0
+5500,Wave Optics,sft,0,0,incorrect,pass1,8192,705,forced,eos,0
